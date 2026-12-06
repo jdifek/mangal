@@ -453,7 +453,7 @@ a:hover{color:var(--fire-dark);text-decoration:underline;}
 .empty-msg{color:var(--ash);font-size:.9rem;padding:20px 0;grid-column:1/-1;}
 /* mobile handled above */
 </style>
-<script type="application/ld+json" id="schema-org">{"@context":"https://schema.org","@type":"Store","name":"МангалПро","url":"https://mangal-pro.ua","telephone":"+380991234567","address":{"@type":"PostalAddress","addressCountry":"UA"}}</script>
+<script type="application/ld+json" id="schema-org">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://mangal-pro.ua/#org","name":"МангалПро","url":"https://mangal-pro.ua","telephone":"+380991234567","logo":{"@type":"ImageObject","url":"https://mangal-pro.ua/favicon.svg"},"address":{"@type":"PostalAddress","addressCountry":"UA"},"sameAs":["https://t.me/mangalpro"]},{"@type":"WebSite","@id":"https://mangal-pro.ua/#website","url":"https://mangal-pro.ua","name":"МангалПро","publisher":{"@id":"https://mangal-pro.ua/#org"}}]}</script>
 </head>
 <body>
 <noscript>
@@ -1322,7 +1322,6 @@ let phoneShown = false;
 /* ─── LANG ─── */
 function setLang(l) {
   if(l === lang) return;
-  // update lang state immediately so UI reflects change at once
   lang = l;
   t = I18N[l];
   document.getElementById('html-root').lang = t.htmlLang;
@@ -1331,12 +1330,12 @@ function setLang(l) {
     if(el) el.classList.toggle('active', id.includes(l));
   });
   updateStaticTexts();
-  // swap locale in hash and navigate (hashchange will call route)
-  const h = (window.location.hash||'').replace(/^#\/*/,'') || '';
-  const parts = h.split('/').filter(Boolean);
+  // Swap locale segment in pathname
+  const path = window.location.pathname || '/';
+  const parts = path.split('/').filter(Boolean);
   if(parts[0]==='uk'||parts[0]==='ru') parts.shift();
-  const newHash = l+(parts.length ? '/'+parts.join('/') : '/');
-  history.replaceState(null, '', '#'+newHash);
+  const newPath = '/'+l+'/'+(parts.length ? parts.join('/')+'/' : '');
+  history.pushState({lang:l}, '', newPath);
   route();
 }
 
@@ -1469,29 +1468,21 @@ function buildFooterCatalog() {
 
 /* ─── ROUTER ─── */
 function go(page, a, b) {
-  // Build clean path without leading slash after #
-  // Result: #uk/  #uk/cat/mangaly  #uk/product/slug  etc.
   const l = lang;
-  const path = page==='home'        ? l+'/' :
-    page==='category'    ? l+'/cat/'+a :
-    page==='subcategory' ? l+'/cat/'+a+'/'+b :
-    page==='product'     ? l+'/product/'+a :
-    l+'/'+page;
-  // Use history.pushState for clean URLs without page reload
-  // Falls back to hash if pushState unavailable
-  try {
-    history.pushState({path}, '', '#'+path);
-    route();
-  } catch(e) {
-    window.location.hash = path;
-  }
+  const path = page==='home'        ? '/'+l+'/' :
+    page==='category'    ? '/'+l+'/cat/'+a+'/' :
+    page==='subcategory' ? '/'+l+'/cat/'+a+'/'+b+'/' :
+    page==='product'     ? '/'+l+'/product/'+a+'/' :
+    '/'+l+'/'+page+'/';
+  history.pushState({page, a, b, lang:l}, '', path);
+  route();
 }
 
 function route() {
-  const h = (window.location.hash||'#').replace(/^#\/*/,'') || '';
-  const parts = h.split('/').filter(Boolean);
+  const path = window.location.pathname || '/';
+  const parts = path.split('/').filter(Boolean);
 
-  // first segment is locale: uk | ru
+  // 1. Detect locale from path prefix
   let offset = 0;
   if(parts[0]==='uk'||parts[0]==='ru') {
     const urlLang = parts[0];
@@ -1508,14 +1499,15 @@ function route() {
     offset = 1;
   }
 
+  // 2. Dispatch to renderer
   const p = parts[offset];
-  if(!p) { renderHome(); updateNavActive('home'); return; }
-  if(p==='cat'&&parts[offset+1]&&parts[offset+2]) { renderSubcategory(parts[offset+1],parts[offset+2]); updateNavActive('cat',parts[offset+1]); return; }
-  if(p==='cat'&&parts[offset+1]) { renderCategory(parts[offset+1]); updateNavActive('cat',parts[offset+1]); return; }
-  if(p==='product'&&parts[offset+1]) { renderProduct(parts[offset+1]); updateNavActive('prod',parts[offset+1]); return; }
-  if(p==='contacts') { renderContacts(); updateNavActive('contacts'); return; }
+  if(!p || p==='') { renderHome(); updateNavActive('home'); return; }
+  if(p==='cat' && parts[offset+1] && parts[offset+2]) { renderSubcategory(parts[offset+1], parts[offset+2]); updateNavActive('cat', parts[offset+1]); return; }
+  if(p==='cat' && parts[offset+1])                    { renderCategory(parts[offset+1]);                     updateNavActive('cat', parts[offset+1]); return; }
+  if(p==='product' && parts[offset+1])                { renderProduct(parts[offset+1]);                       updateNavActive('prod', parts[offset+1]); return; }
+  if(p==='contacts') { renderContacts();           updateNavActive('contacts'); return; }
   if(p==='delivery') { renderInfoPage('delivery'); updateNavActive(''); return; }
-  if(p==='return') { renderInfoPage('return'); updateNavActive(''); return; }
+  if(p==='return')   { renderInfoPage('return');   updateNavActive(''); return; }
   renderHome(); updateNavActive('home');
 }
 
@@ -1540,7 +1532,6 @@ function updateNavActive(type, id) {
   }
 }
 
-window.addEventListener('hashchange', route);
 window.addEventListener('popstate', route);
 
 /* ─── META ─── */
@@ -1554,14 +1545,15 @@ function setMeta(title, desc) {
   let hrefUk = document.getElementById('hreflang-uk');
   let hrefRu = document.getElementById('hreflang-ru');
   const base = 'https://mangal-pro.ua/';
-  const h = (window.location.hash||'').replace(/^#\/*/,'').replace(/^(uk|ru)/,'');
+  const path = window.location.pathname || '/';
+  const pathNoLang = path.replace(/^\/(uk|ru)/, '');
   if(!hrefUk) {
     hrefUk = document.createElement('link'); hrefUk.rel='alternate'; hrefUk.hreflang='uk'; hrefUk.id='hreflang-uk'; document.head.appendChild(hrefUk);
     hrefRu = document.createElement('link'); hrefRu.rel='alternate'; hrefRu.hreflang='ru'; hrefRu.id='hreflang-ru'; document.head.appendChild(hrefRu);
   }
-  hrefUk.href = base+'#uk'+h;
-  hrefRu.href = base+'#ru'+h;
-  document.getElementById('canonical').href = base+'#'+lang+h;
+  hrefUk.href = base+'uk'+pathNoLang;
+  hrefRu.href = base+'ru'+pathNoLang;
+  document.getElementById('canonical').href = base+lang+pathNoLang;
 }
 
 /* inject JSON-LD schema per page */
@@ -1579,24 +1571,29 @@ function setBreadcrumbSchema(items) {
       '@type':'ListItem',
       'position': i+1,
       'name': item.name,
-      'item': 'https://mangal-pro.ua/#/'+lang+item.path
+      'item': 'https://mangal-pro.ua/'+lang+item.path
     }))
   });
 }
 
 /* ─── INIT ─── */
 function init() {
-  // 1. Detect lang from hash (or default to 'uk')
-  const h0 = (window.location.hash||'').replace(/^#\/*/,'');
-  const p0 = h0.split('/').filter(Boolean)[0];
+  // 1. Read lang from URL path
+  const path0 = window.location.pathname || '/';
+  const p0 = path0.split('/').filter(Boolean)[0];
   if(p0==='uk'||p0==='ru') {
     lang = p0;
     t = I18N[lang];
+  } else {
+    // No locale in path — redirect to /uk/ + keep rest of path
+    const rest = path0.replace(/^\/+/,'');
+    history.replaceState(null, '', '/'+lang+'/'+(rest||''));
   }
-  // 2. ALWAYS run static texts first — header/footer must render regardless
+
+  // 2. Always fill header/footer before anything else
   updateStaticTexts();
 
-  // 3. Remove invalid on input
+  // 3. Input validation — remove red border on typing
   document.addEventListener('input', e => {
     if(e.target.classList.contains('invalid')) {
       e.target.classList.remove('invalid');
@@ -1605,14 +1602,7 @@ function init() {
     }
   });
 
-  // 4. If no locale in hash — silently rewrite hash then render
-  if(p0!=='uk' && p0!=='ru') {
-    const rest = h0.replace(/^\/+/,'');
-    // replace hash without triggering hashchange (we render manually below)
-    history.replaceState(null, '', '#'+lang+(rest ? '/'+rest : '/'));
-  }
-
-  // 5. Always render the page on first load
+  // 4. Render current page
   route();
 }
 
@@ -1621,7 +1611,9 @@ function init() {
 /* ─── HOME ─── */
 function renderHome() {
   setMeta('МангалПро — '+t.heroSub, SITE.defaultDesc);
-  setSchema('WebSite',{'@context':'https://schema.org','@type':'WebSite','name':'МангалПро','url':'https://mangal-pro.ua','inLanguage':lang==='uk'?'uk-UA':'ru-UA'});
+  setSchema('WebSite',{'@context':'https://schema.org','@type':'WebSite','name':'МангалПро','url':'https://mangal-pro.ua/'+lang+'/',
+    'potentialAction':{'@type':'SearchAction','target':'https://mangal-pro.ua/'+lang+'/cat/{search_term_string}/','query-input':'required name=search_term_string'},
+    'inLanguage':lang==='uk'?'uk-UA':'ru-UA'});
   const rec = PRODUCTS.filter(p=>p.recommended);
   const seo = HOME_SEO[lang];
   document.getElementById('main-content').innerHTML = `
