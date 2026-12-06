@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mangal-burzhuyka.com.ua/sitemap.xml
+
+# Block non-content
+Disallow: /app/
