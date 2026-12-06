@@ -10,6 +10,7 @@
 <meta property="og:description" id="og-desc" content="">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="uk_UA">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23e85d04'/><text y='.9em' font-size='72' x='50%25' text-anchor='middle'>🔥</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -205,6 +206,8 @@ a:hover{color:var(--fire-dark);text-decoration:underline;}
 .prod-img-wrap img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s;}
 .product-card:hover .prod-img-wrap img{transform:scale(1.04);}
 .prod-badge{position:absolute;top:10px;left:10px;background:var(--fire);color:var(--white);font-size:.7rem;font-weight:700;padding:3px 8px;border-radius:2px;font-family:'Oswald',sans-serif;letter-spacing:.05em;}
+.prod-badge-pick{background:var(--ember);color:var(--coal);}
+.prod-badge-rec{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.55);color:var(--ember);font-size:.68rem;font-weight:700;padding:3px 7px;border-radius:2px;font-family:'Oswald',sans-serif;letter-spacing:.03em;backdrop-filter:blur(4px);}
 .product-info{padding:13px 15px;flex:1;display:flex;flex-direction:column;gap:4px;}
 .product-name{font-family:'Oswald',sans-serif;font-weight:500;font-size:1rem;cursor:pointer;color:var(--coal);line-height:1.25;letter-spacing:.01em;}
 .product-name:hover{color:var(--fire);}
@@ -453,6 +456,14 @@ a:hover{color:var(--fire-dark);text-decoration:underline;}
 <script type="application/ld+json" id="schema-org">{"@context":"https://schema.org","@type":"Store","name":"МангалПро","url":"https://mangal-pro.ua","telephone":"+380991234567","address":{"@type":"PostalAddress","addressCountry":"UA"}}</script>
 </head>
 <body>
+<noscript>
+  <style>.noscript-msg{max-width:700px;margin:60px auto;padding:40px 30px;font-family:sans-serif;text-align:center;background:#fff;border-radius:8px;box-shadow:0 2px 20px rgba(0,0,0,.1);}</style>
+  <div class="noscript-msg">
+    <h1 style="font-size:1.5rem;margin-bottom:12px;">МангалПро — Мангали та буржуйки</h1>
+    <p style="color:#666;line-height:1.6;">Для перегляду сайту увімкніть JavaScript у браузері.<br>Для просмотра сайта включите JavaScript в браузере.</p>
+    <p style="margin-top:16px;"><a href="tel:+380991234567" style="color:#e85d04;font-weight:bold;font-size:1.1rem;">+380 99 123 45 67</a></p>
+  </div>
+</noscript>
 
 <!-- ══════════════ JSON CONFIG ══════════════ -->
 <script>
@@ -817,9 +828,17 @@ const CATEGORIES = [
 
 /* ── PRODUCTS ── */
 const PRODUCTS = [
+  /* ─────────────────────────────────────────
+   * Поля для керування виглядом:
+   *   order: число — порядок в категорії (менше = вище)
+   *   badge: "Хіт" | "Новинка" | "Акція" | "Рекомендовано" | null
+   *   recommended: true — показується на головній
+   *   topPick: true — показується плашка "Вибір редакції"
+   * ───────────────────────────────────────── */
   {
     id:"prod1", slug:"mangal-5mm-13-shampuriv",
     categoryId:"mangaly", subcategoryId:"stacionarni",
+    order:1, recommended:true, topPick:true,
     model:"414С", price:10750, oldPrice:null,
     imgs:[
       "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80",
@@ -849,12 +868,12 @@ const PRODUCTS = [
       {name:"Олексій Т.",date:"15.11.2026",rating:5,text:{uk:"Відмінна якість! Мангал масивний, добре зварений. Шашлик готується рівномірно.",ru:"Отличное качество! Мангал массивный, хорошо сварен. Шашлык готовится равномерно."}},
       {name:"Марина К.",date:"02.10.2026",rating:5,text:{uk:"Замовляла в подарунок чоловікові. Він у захваті! Доставка швидка, упакування надійне.",ru:"Заказывала в подарок мужу. Он в восторге! Доставка быстрая, упаковка надёжная."}},
       {name:"Василь Г.",date:"18.09.2026",rating:4,text:{uk:"Гарний мангал, сталь справді товста. Єдиний мінус — важкуватий для перевезення.",ru:"Хороший мангал, сталь действительно толстая. Единственный минус — тяжеловат для перевозки."}}
-    ],
-    recommended:true
+    ]
   },
   {
     id:"prod2", slug:"mangal-rozbirnyi-3mm",
     categoryId:"mangaly", subcategoryId:"rozbirni",
+    order:1, recommended:true, topPick:false,
     model:"R-200", price:1890, oldPrice:2200,
     imgs:[
       "https://images.unsplash.com/photo-1529565214787-5e18a35e1a07?w=800&q=80",
@@ -879,12 +898,12 @@ const PRODUCTS = [
       metaDesc:"Разборный мангал R-200 для пикника. Вес 4,2 кг, сталь 3 мм. Акционная цена 1890 грн.",
       seoText:"Мангал разборный R-200 — незаменимый помощник для отдыха на природе. Быстро собирается и разбирается, в сложенном виде занимает минимум места."
     },
-    reviews:[{name:"Дмитро Л.",date:"10.11.2026",rating:5,text:{uk:"Відмінний мангал для виїздів! Легкий, компактний. Шашлик смачний!",ru:"Отличный мангал для выездов! Лёгкий, компактный. Шашлык вкусный!"}}],
-    recommended:true
+    reviews:[{name:"Дмитро Л.",date:"10.11.2026",rating:5,text:{uk:"Відмінний мангал для виїздів! Легкий, компактний. Шашлик смачний!",ru:"Отличный мангал для выездов! Лёгкий, компактный. Шашлык вкусный!"}}]
   },
   {
     id:"prod3", slug:"burzhuika-klasychna-100",
     categoryId:"burzhuiky", subcategoryId:"klasychni",
+    order:1, recommended:true, topPick:false,
     model:"BK-100", price:3200, oldPrice:null,
     imgs:[
       "https://images.unsplash.com/photo-1612198273689-b2f925832f48?w=800&q=80",
@@ -909,12 +928,12 @@ const PRODUCTS = [
       metaDesc:"Буржуйка BK-100 из стали 4 мм, мощность 15 кВт, площадь обогрева до 100 м². Цена 3200 грн.",
       seoText:"Буржуйка BK-100 — проверенная временем конструкция, которая эффективно отапливает помещения площадью до 100 м²."
     },
-    reviews:[{name:"Іван М.",date:"05.11.2026",rating:5,text:{uk:"Відмінна піч! Гараж 60 м² прогріває за 30 хвилин.",ru:"Отличная печь! Гараж 60 м² прогревает за 30 минут."}}],
-    recommended:true
+    reviews:[{name:"Іван М.",date:"05.11.2026",rating:5,text:{uk:"Відмінна піч! Гараж 60 м² прогріває за 30 хвилин.",ru:"Отличная печь! Гараж 60 м² прогревает за 30 минут."}}]
   },
   {
     id:"prod4", slug:"mangal-stacionarnyi-deluxe",
     categoryId:"mangaly", subcategoryId:"stacionarni",
+    order:2, recommended:false, topPick:false,
     model:"ST-500", price:15900, oldPrice:null,
     imgs:[
       "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&q=80",
@@ -939,12 +958,12 @@ const PRODUCTS = [
       metaDesc:"Стационарный мангал ST-500 из стали 5 мм, с крышей и боковыми полками. Цена 15 900 грн.",
       seoText:"Мангал Deluxe ST-500 — настоящая кулинарная мастерская под открытым небом. Массивная конструкция из стали 5 мм рассчитана на десятилетия интенсивного использования."
     },
-    reviews:[],
-    recommended:false
+    reviews:[]
   },
   {
     id:"prod5", slug:"burzhuika-z-varuvalnoiu",
     categoryId:"burzhuiky", subcategoryId:"z-varuvalnym",
+    order:1, recommended:true, topPick:false,
     model:"BV-80", price:2650, oldPrice:null,
     imgs:[
       "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=800&q=80",
@@ -969,12 +988,12 @@ const PRODUCTS = [
       metaDesc:"Буржуйка BV-80 с варочной поверхностью, мощность 8 кВт. Цена 2650 грн.",
       seoText:"Буржуйка с варочной поверхностью BV-80 — идеальное решение для дачи и гаража, где нужны и обогрев, и возможность приготовить еду."
     },
-    reviews:[],
-    recommended:true
+    reviews:[]
   },
   {
     id:"prod6", slug:"mangal-rozbirnyi-premium-4mm",
     categoryId:"mangaly", subcategoryId:"rozbirni",
+    order:2, recommended:false, topPick:false,
     model:"RP-400", price:3490, oldPrice:3900,
     imgs:[
       "https://images.unsplash.com/photo-1529565214787-5e18a35e1a07?w=800&q=80",
@@ -999,8 +1018,7 @@ const PRODUCTS = [
       metaDesc:"Разборный мангал RP-400 из стали 4 мм с крышкой-барбекю. Акционная цена 3490 грн.",
       seoText:"Мангал разборный RP-400 — оптимальный выбор для тех, кто часто выезжает на природу и ценит качество."
     },
-    reviews:[],
-    recommended:false
+    reviews:[]
   }
 ];
 
@@ -1304,14 +1322,22 @@ let phoneShown = false;
 /* ─── LANG ─── */
 function setLang(l) {
   if(l === lang) return;
-  // swap the locale segment in the current hash and navigate
-  const h = (window.location.hash||'').replace('#','') || '/';
+  // update lang state immediately so UI reflects change at once
+  lang = l;
+  t = I18N[l];
+  document.getElementById('html-root').lang = t.htmlLang;
+  ['lang-uk','lang-ru','dlang-uk','dlang-ru'].forEach(id => {
+    const el = document.getElementById(id);
+    if(el) el.classList.toggle('active', id.includes(l));
+  });
+  updateStaticTexts();
+  // swap locale in hash and navigate (hashchange will call route)
+  const h = (window.location.hash||'').replace(/^#\/*/,'') || '';
   const parts = h.split('/').filter(Boolean);
-  // remove existing locale prefix if present
   if(parts[0]==='uk'||parts[0]==='ru') parts.shift();
-  const newHash = '/'+l+(parts.length ? '/'+parts.join('/') : '/');
-  window.location.hash = newHash;
-  // route() will fire via hashchange and update lang
+  const newHash = l+(parts.length ? '/'+parts.join('/') : '/');
+  history.replaceState(null, '', '#'+newHash);
+  route();
 }
 
 function updateStaticTexts() {
@@ -1443,16 +1469,26 @@ function buildFooterCatalog() {
 
 /* ─── ROUTER ─── */
 function go(page, a, b) {
-  const l = '/'+lang;
-  window.location.hash = page==='home'        ? l+'/' :
+  // Build clean path without leading slash after #
+  // Result: #uk/  #uk/cat/mangaly  #uk/product/slug  etc.
+  const l = lang;
+  const path = page==='home'        ? l+'/' :
     page==='category'    ? l+'/cat/'+a :
     page==='subcategory' ? l+'/cat/'+a+'/'+b :
     page==='product'     ? l+'/product/'+a :
     l+'/'+page;
+  // Use history.pushState for clean URLs without page reload
+  // Falls back to hash if pushState unavailable
+  try {
+    history.pushState({path}, '', '#'+path);
+    route();
+  } catch(e) {
+    window.location.hash = path;
+  }
 }
 
 function route() {
-  const h = (window.location.hash||'').replace('#','') || '/';
+  const h = (window.location.hash||'#').replace(/^#\/*/,'') || '';
   const parts = h.split('/').filter(Boolean);
 
   // first segment is locale: uk | ru
@@ -1463,10 +1499,10 @@ function route() {
       lang = urlLang;
       t = I18N[lang];
       document.getElementById('html-root').lang = t.htmlLang;
-      document.getElementById('lang-uk').classList.toggle('active', lang==='uk');
-      document.getElementById('lang-ru').classList.toggle('active', lang==='ru');
-      document.getElementById('dlang-uk')?.classList.toggle('active', lang==='uk');
-      document.getElementById('dlang-ru')?.classList.toggle('active', lang==='ru');
+      ['lang-uk','lang-ru','dlang-uk','dlang-ru'].forEach(id => {
+        const el = document.getElementById(id);
+        if(el) el.classList.toggle('active', id.includes(lang));
+      });
       updateStaticTexts();
     }
     offset = 1;
@@ -1505,6 +1541,7 @@ function updateNavActive(type, id) {
 }
 
 window.addEventListener('hashchange', route);
+window.addEventListener('popstate', route);
 
 /* ─── META ─── */
 function setMeta(title, desc) {
@@ -1517,40 +1554,65 @@ function setMeta(title, desc) {
   let hrefUk = document.getElementById('hreflang-uk');
   let hrefRu = document.getElementById('hreflang-ru');
   const base = 'https://mangal-pro.ua/';
-  const h = (window.location.hash||'').replace('#','').replace(/^\/+(uk|ru)/,'');
+  const h = (window.location.hash||'').replace(/^#\/*/,'').replace(/^(uk|ru)/,'');
   if(!hrefUk) {
     hrefUk = document.createElement('link'); hrefUk.rel='alternate'; hrefUk.hreflang='uk'; hrefUk.id='hreflang-uk'; document.head.appendChild(hrefUk);
     hrefRu = document.createElement('link'); hrefRu.rel='alternate'; hrefRu.hreflang='ru'; hrefRu.id='hreflang-ru'; document.head.appendChild(hrefRu);
   }
-  hrefUk.href = base+'#/uk'+h;
-  hrefRu.href = base+'#/ru'+h;
-  document.getElementById('canonical').href = base+'#/'+lang+h;
+  hrefUk.href = base+'#uk'+h;
+  hrefRu.href = base+'#ru'+h;
+  document.getElementById('canonical').href = base+'#'+lang+h;
+}
+
+/* inject JSON-LD schema per page */
+function setSchema(type, data) {
+  let el = document.getElementById('schema-page');
+  if(!el) { el = document.createElement('script'); el.type='application/ld+json'; el.id='schema-page'; document.head.appendChild(el); }
+  el.textContent = JSON.stringify(data);
+}
+
+function setBreadcrumbSchema(items) {
+  setSchema('BreadcrumbList', {
+    '@context':'https://schema.org',
+    '@type':'BreadcrumbList',
+    'itemListElement': items.map((item,i) => ({
+      '@type':'ListItem',
+      'position': i+1,
+      'name': item.name,
+      'item': 'https://mangal-pro.ua/#/'+lang+item.path
+    }))
+  });
 }
 
 /* ─── INIT ─── */
 function init() {
-  // detect initial lang from hash (before first route() call)
-  const h0 = (window.location.hash||'').replace('#','');
+  // 1. Detect lang from hash (or default to 'uk')
+  const h0 = (window.location.hash||'').replace(/^#\/*/,'');
   const p0 = h0.split('/').filter(Boolean)[0];
   if(p0==='uk'||p0==='ru') {
     lang = p0;
     t = I18N[lang];
   }
-  // if no locale in hash, write it in so URLs are always canonical
-  if(p0!=='uk' && p0!=='ru') {
-    const rest = h0.replace(/^\/+/,'');
-    window.location.hash = '/'+lang+(rest ? '/'+rest : '/');
-    return; // hashchange will fire route()
-  }
-  // remove invalid on input
+  // 2. ALWAYS run static texts first — header/footer must render regardless
+  updateStaticTexts();
+
+  // 3. Remove invalid on input
   document.addEventListener('input', e => {
     if(e.target.classList.contains('invalid')) {
       e.target.classList.remove('invalid');
-      const err = document.getElementById('e-'+e.target.id);
-      if(err) err.classList.remove('show');
+      const el = document.getElementById('e-'+e.target.id);
+      if(el) el.classList.remove('show');
     }
   });
-  updateStaticTexts();
+
+  // 4. If no locale in hash — silently rewrite hash then render
+  if(p0!=='uk' && p0!=='ru') {
+    const rest = h0.replace(/^\/+/,'');
+    // replace hash without triggering hashchange (we render manually below)
+    history.replaceState(null, '', '#'+lang+(rest ? '/'+rest : '/'));
+  }
+
+  // 5. Always render the page on first load
   route();
 }
 
@@ -1559,6 +1621,7 @@ function init() {
 /* ─── HOME ─── */
 function renderHome() {
   setMeta('МангалПро — '+t.heroSub, SITE.defaultDesc);
+  setSchema('WebSite',{'@context':'https://schema.org','@type':'WebSite','name':'МангалПро','url':'https://mangal-pro.ua','inLanguage':lang==='uk'?'uk-UA':'ru-UA'});
   const rec = PRODUCTS.filter(p=>p.recommended);
   const seo = HOME_SEO[lang];
   document.getElementById('main-content').innerHTML = `
@@ -1634,6 +1697,7 @@ function renderCategory(catId) {
   if(!cat) { go('home'); return; }
   const cl = cat[lang];
   setMeta(cl.metaTitle, cl.metaDesc);
+  setBreadcrumbSchema([{name:t.home,path:'/'},{name:cl.name,path:'/cat/'+catId}]);
 
   document.getElementById('main-content').innerHTML = `
 <div class="container">
@@ -1700,9 +1764,10 @@ function filterCat() {
   if(sort==='price-asc') prods.sort((a,b)=>a.price-b.price);
   else if(sort==='price-desc') prods.sort((a,b)=>b.price-a.price);
   else if(sort==='rating') prods.sort((a,b)=>b.rating-a.rating);
+  else prods = sortProds(prods); // default = by order field
   const pc = document.getElementById('pcount');
   if(pc) pc.textContent = prods.length+' '+t.goods;
-  renderCards('cat-grid', prods);
+  renderCards('cat-grid', prods, true); // skipSort=true, already sorted above
 }
 
 /* ─── SUBCATEGORY ─── */
@@ -1712,6 +1777,7 @@ function renderSubcategory(catId, subcatId) {
   if(!cat||!sub) { go('category',catId); return; }
   const cl = cat[lang]; const sl = sub[lang];
   setMeta(sl.metaTitle, sl.metaDesc);
+  setBreadcrumbSchema([{name:t.home,path:'/'},{name:cl.name,path:'/cat/'+catId},{name:sl.name,path:'/cat/'+catId+'/'+subcatId}]);
 
   document.getElementById('main-content').innerHTML = `
 <div class="container">
@@ -1774,9 +1840,10 @@ function filterSub() {
   if(sort==='price-asc') prods.sort((a,b)=>a.price-b.price);
   else if(sort==='price-desc') prods.sort((a,b)=>b.price-a.price);
   else if(sort==='rating') prods.sort((a,b)=>b.rating-a.rating);
+  else prods = sortProds(prods);
   const pc=document.getElementById('spcount');
   if(pc) pc.textContent=prods.length+' '+t.goods;
-  renderCards('subcat-grid', prods);
+  renderCards('subcat-grid', prods, true);
 }
 
 /* ─── PRODUCT ─── */
@@ -1790,6 +1857,23 @@ function renderProduct(slugOrId) {
   const allRevs = [...prod.reviews, ...(prod._customReviews||[])];
   const recs = PRODUCTS.filter(p=>p.id!==prod.id&&p.recommended).slice(0,4);
   setMeta(pl.metaTitle, pl.metaDesc);
+  setBreadcrumbSchema([
+    {name:t.home,path:'/'},
+    {name:cat[lang].name,path:'/cat/'+cat.id},
+    ...(sub?[{name:sub[lang].name,path:'/cat/'+cat.id+'/'+sub.id}]:[]),
+    {name:pl.name,path:'/product/'+prod.slug}
+  ]);
+  setSchema('Product',{
+    '@context':'https://schema.org',
+    '@type':'Product',
+    'name':pl.name,
+    'description':pl.shortDesc,
+    'image':prod.imgs,
+    'sku':prod.model,
+    'brand':{'@type':'Brand','name':'МангалПро'},
+    'offers':{'@type':'Offer','priceCurrency':'UAH','price':prod.price,'availability':'https://schema.org/InStock','seller':{'@type':'Organization','name':'МангалПро'}},
+    'aggregateRating':{'@type':'AggregateRating','ratingValue':prod.rating,'reviewCount':prod.reviewCount}
+  });
   const guarSpec = pl.specs.find(s=>s[0]===t.guaranteeLabel||(lang==='ru'&&s[0]==='Гарантия')||(lang==='uk'&&s[0]==='Гарантія'));
 
   document.getElementById('main-content').innerHTML = `
@@ -1982,19 +2066,29 @@ function renderInfoPage(type) {
 }
 
 /* ══════════════ CARDS ══════════════ */
-function renderCards(containerId, prods) {
+function sortProds(prods) {
+  return [...prods].sort((a,b) => (a.order||99) - (b.order||99));
+}
+
+function renderCards(containerId, prods, skipSort) {
   const c = document.getElementById(containerId);
   if(!c) return;
-  if(!prods.length) { c.innerHTML=`<p class="empty-msg">${lang==='uk'?'Товарів не знайдено':'Товаров не найдено'}</p>`; return; }
+  const sorted = skipSort ? prods : sortProds(prods);
+  if(!sorted.length) { c.innerHTML=`<p class="empty-msg">${lang==='uk'?'Товарів не знайдено':'Товаров не найдено'}</p>`; return; }
   c.innerHTML = '';
-  prods.forEach(prod => {
+  sorted.forEach(prod => {
     const pl = prod[lang];
     const d = document.createElement('div');
     d.className = 'product-card';
+    // badge: topPick overrides badge text
+    const badgeHtml = prod.topPick
+      ? `<div class="prod-badge prod-badge-pick">${lang==='uk'?'Вибір редакції':'Выбор редакции'}</div>`
+      : prod.badge ? `<div class="prod-badge">${prod.badge}</div>` : '';
     d.innerHTML = `
       <div class="prod-img-wrap" onclick="go('product','${prod.slug}')">
         <img src="${prod.imgs[0]}" alt="${pl.name}" loading="lazy">
-        ${prod.badge?`<div class="prod-badge">${prod.badge}</div>`:''}
+        ${badgeHtml}
+        ${prod.recommended && !prod.topPick ? `<div class="prod-badge-rec">${lang==='uk'?'★ Рекомендовано':'★ Рекомендуем'}</div>` : ''}
       </div>
       <div class="product-info">
         <div class="product-name" onclick="go('product','${prod.slug}')">${pl.name}</div>
