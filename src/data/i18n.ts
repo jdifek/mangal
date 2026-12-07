@@ -25,7 +25,7 @@ export const uiStrings = {
   uk: {
     home: 'Головна',
     catalog: 'Каталог',
-    allProducts: 'Усі товари',
+    allProducts: 'Всі товари',
     recommended: 'Рекомендовані товари',
     categories: 'Категорії',
     subcategories: 'Підкатегорії',
