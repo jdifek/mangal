@@ -1,5 +1,22 @@
 {
   "cleanUrls": true,
   "trailingSlash": true,
-  "rewrites": [{ "source": "/((?!assets/).*)", "destination": "/404.html" }]
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/uk/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path((?!uk(?:/|$)|ru(?:/|$)|assets/|404\\.html|favicon\\.svg|robots\\.txt|sitemap\\.xml).*)",
+      "destination": "/uk/:path",
+      "statusCode": 301
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/((?!assets/).*)",
+      "destination": "/404.html"
+    }
+  ]
 }

@@ -1,14 +1,25 @@
-import { categoriesFor, productsFor } from '../data/content';
+import {
+  categoriesFor,
+  productsFor,
+  settingsFor,
+} from '../data/content';
 
 export const SITE_URL = 'https://mangal-burzhuyka.com.ua';
 
 export type SiteRoute = {
-  path: string; // without domain, with trailing slash
+  path: string;
   title: string;
   description: string;
   image?: string;
   jsonLd: unknown[];
 };
+
+function localizedPath(lang: 'uk' | 'ru', path: string): string {
+  const clean = path.replace(/^\/(uk|ru)(?=\/|$)/, '') || '/';
+  const normalized = clean.startsWith('/') ? clean : `/${clean}`;
+
+  return `/${lang}${normalized === '/' ? '/' : normalized}`;
+}
 
 function crumbsLd(crumbs: { label: string; to?: string }[]) {
   return {
@@ -24,140 +35,211 @@ function crumbsLd(crumbs: { label: string; to?: string }[]) {
 }
 
 export function buildRoutes(): SiteRoute[] {
-  const categories = categoriesFor('uk');
-  const products = productsFor('uk');
   const routes: SiteRoute[] = [];
 
-  // Home
-  routes.push({
-    path: '/',
-    title: 'Мангали та буржуйки від виробника — BORO',
-    description:
-      'Мангали розбірні та стаціонарні, буржуйки на дровах. Власне виробництво, товста сталь 3–5 мм, доставка Новою Поштою по всій Україні, гарантія до 2 років.',
-    jsonLd: [
-      {
-        '@context': 'https://schema.org',
-        '@type': 'WebSite',
-        name: 'Mangal BORO',
-        url: SITE_URL,
-      },
-      crumbsLd([{ label: 'Головна', to: '/' }]),
-    ],
-  });
+  for (const lang of ['uk', 'ru'] as const) {
+    const isUk = lang === 'uk';
 
-  // Catalog
-  routes.push({
-    path: '/catalog/',
-    title: 'Каталог мангалів та буржуєк — BORO',
-    description:
-      'Повний каталог: мангали розбірні та стаціонарні, буржуйки, аксесуари. Виробництво BORO, доставка по Україні, гарантія до 2 років.',
-    jsonLd: [crumbsLd([{ label: 'Головна', to: '/' }, { label: 'Каталог', to: '/catalog/' }])],
-  });
+    const categories = categoriesFor(lang);
+    const products = productsFor(lang);
+    const settings = settingsFor(lang);
 
-  // Categories & subcategories
-  for (const cat of categories) {
+    const homePath = localizedPath(lang, '/');
+    const catalogPath = localizedPath(lang, '/catalog/');
+
+    const homeLabel = isUk ? 'Головна' : 'Главная';
+
+    // Home
     routes.push({
-      path: `/cat/${cat.slug}/`,
-      title: cat.metaTitle,
-      description: cat.metaDescription,
-      image: cat.image,
+      path: homePath,
+      title: settings.home.metaTitle,
+      description: settings.home.metaDescription,
       jsonLd: [
-        crumbsLd([{ label: 'Головна', to: '/' }, { label: cat.name, to: `/cat/${cat.slug}/` }]),
         {
           '@context': 'https://schema.org',
-          '@type': 'CollectionPage',
-          name: cat.name,
-          description: cat.metaDescription,
-          url: `${SITE_URL}/cat/${cat.slug}/`,
+          '@type': 'WebSite',
+          name: 'Mangal BORO',
+          url: SITE_URL + homePath,
         },
+        crumbsLd([
+          { label: homeLabel, to: homePath },
+        ]),
       ],
     });
-    for (const sub of cat.subcategories) {
+
+    // Catalog
+    routes.push({
+      path: catalogPath,
+      title: isUk
+        ? 'Каталог мангалів та буржуєк — BORO'
+        : 'Каталог мангалов и буржуек — BORO',
+      description: isUk
+        ? 'Повний каталог: мангали розбірні та стаціонарні, буржуйки, аксесуари. Виробництво BORO, доставка по Україні, гарантія до 2 років.'
+        : 'Полный каталог: разборные и стационарные мангалы, буржуйки и аксессуары. Производство BORO, доставка по Украине, гарантия до 2 лет.',
+      jsonLd: [
+        crumbsLd([
+          { label: homeLabel, to: homePath },
+          { label: isUk ? 'Каталог' : 'Каталог', to: catalogPath },
+        ]),
+      ],
+    });
+
+    // Categories and subcategories
+    for (const cat of categories) {
+      const catPath = localizedPath(lang, `/cat/${cat.slug}/`);
+
       routes.push({
-        path: `/cat/${cat.slug}/${sub.slug}/`,
-        title: sub.metaTitle,
-        description: sub.metaDescription,
-        image: sub.image,
+        path: catPath,
+        title: cat.metaTitle,
+        description: cat.metaDescription,
+        image: cat.image,
         jsonLd: [
           crumbsLd([
-            { label: 'Головна', to: '/' },
-            { label: cat.name, to: `/cat/${cat.slug}/` },
-            { label: sub.name, to: `/cat/${cat.slug}/${sub.slug}/` },
+            { label: homeLabel, to: homePath },
+            { label: cat.name, to: catPath },
+          ]),
+          {
+            '@context': 'https://schema.org',
+            '@type': 'CollectionPage',
+            name: cat.name,
+            description: cat.metaDescription,
+            url: SITE_URL + catPath,
+          },
+        ],
+      });
+
+      for (const sub of cat.subcategories) {
+        const subPath = localizedPath(
+          lang,
+          `/cat/${cat.slug}/${sub.slug}/`,
+        );
+
+        routes.push({
+          path: subPath,
+          title: sub.metaTitle,
+          description: sub.metaDescription,
+          image: sub.image,
+          jsonLd: [
+            crumbsLd([
+              { label: homeLabel, to: homePath },
+              { label: cat.name, to: catPath },
+              { label: sub.name, to: subPath },
+            ]),
+          ],
+        });
+      }
+    }
+
+    // Products
+    for (const p of products) {
+      const cat = categories.find((c) => c.slug === p.category);
+      const productPath = localizedPath(lang, `/product/${p.slug}/`);
+
+      const crumbs = [
+        { label: homeLabel, to: homePath },
+        ...(cat
+          ? [{
+              label: cat.name,
+              to: localizedPath(lang, `/cat/${cat.slug}/`),
+            }]
+          : []),
+        { label: p.title, to: productPath },
+      ];
+
+      routes.push({
+        path: productPath,
+        title: isUk
+          ? `${p.title} — купити за ${p.price} грн — BORO`
+          : `${p.title} — купить за ${p.price} грн — BORO`,
+        description: p.short,
+        image: p.images[0],
+        jsonLd: [
+          crumbsLd(crumbs),
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Product',
+            name: p.title,
+            image: p.images,
+            description: p.description,
+            sku: p.model,
+            brand: {
+              '@type': 'Brand',
+              name: 'BORO',
+            },
+            aggregateRating: {
+              '@type': 'AggregateRating',
+              ratingValue: p.reviewsMeta.rating,
+              reviewCount: p.reviewsMeta.count,
+            },
+            offers: {
+              '@type': 'Offer',
+              url: SITE_URL + productPath,
+              priceCurrency: 'UAH',
+              price: p.price,
+              availability: 'https://schema.org/InStock',
+            },
+          },
+        ],
+      });
+    }
+
+    // Cart
+    const cartPath = localizedPath(lang, '/cart/');
+
+    routes.push({
+      path: cartPath,
+      title: isUk
+        ? 'Кошик та оформлення замовлення — BORO'
+        : 'Корзина и оформление заказа — BORO',
+      description: isUk
+        ? 'Оформлення замовлення: накладений платіж, доставка Новою Поштою по всій Україні.'
+        : 'Оформление заказа: оплата при получении, доставка Новой Почтой по всей Украине.',
+      jsonLd: [
+        crumbsLd([
+          { label: homeLabel, to: homePath },
+          { label: isUk ? 'Кошик' : 'Корзина', to: cartPath },
+        ]),
+      ],
+    });
+
+    // Information pages
+    const infoPages = [
+      {
+        key: 'delivery',
+        route: '/dostavka-ta-oplata/',
+        page: settings.infoPages.delivery,
+        label: settings.infoLinks.delivery.label,
+      },
+      {
+        key: 'returns',
+        route: '/obmin-i-povernennya/',
+        page: settings.infoPages.returns,
+        label: settings.infoLinks.returns.label,
+      },
+      {
+        key: 'contacts',
+        route: '/kontakty/',
+        page: settings.infoPages.contacts,
+        label: settings.infoLinks.contacts.label,
+      },
+    ];
+
+    for (const info of infoPages) {
+      const path = localizedPath(lang, info.route);
+
+      routes.push({
+        path,
+        title: info.page.metaTitle,
+        description: info.page.metaDescription,
+        jsonLd: [
+          crumbsLd([
+            { label: homeLabel, to: homePath },
+            { label: info.label, to: path },
           ]),
         ],
       });
     }
   }
-
-  // Products
-  for (const p of products) {
-    const cat = categories.find((c) => c.slug === p.category);
-    const crumbs = [
-      { label: 'Головна', to: '/' },
-      ...(cat ? [{ label: cat.name, to: `/cat/${cat.slug}/` }] : []),
-      { label: p.title, to: `/product/${p.slug}/` },
-    ];
-    routes.push({
-      path: `/product/${p.slug}/`,
-      title: `${p.title} — купити за ${p.price} грн — BORO`,
-      description: p.short,
-      image: p.images[0],
-      jsonLd: [
-        crumbsLd(crumbs),
-        {
-          '@context': 'https://schema.org',
-          '@type': 'Product',
-          name: p.title,
-          image: p.images,
-          description: p.description,
-          sku: p.model,
-          brand: { '@type': 'Brand', name: 'BORO' },
-          aggregateRating: {
-            '@type': 'AggregateRating',
-            ratingValue: p.reviewsMeta.rating,
-            reviewCount: p.reviewsMeta.count,
-          },
-          offers: {
-            '@type': 'Offer',
-            url: `${SITE_URL}/product/${p.slug}/`,
-            priceCurrency: 'UAH',
-            price: p.price,
-            availability: 'https://schema.org/InStock',
-          },
-        },
-      ],
-    });
-  }
-
-  // Cart, info pages
-  routes.push(
-    {
-      path: '/cart/',
-      title: 'Кошик та оформлення замовлення — BORO',
-      description:
-        'Оформлення замовлення: накладений платіж (оплата при отриманні), доставка Новою Поштою по всій Україні.',
-      jsonLd: [crumbsLd([{ label: 'Головна', to: '/' }, { label: 'Кошик', to: '/cart/' }])],
-    },
-    {
-      path: '/dostavka-ta-oplata/',
-      title: 'Доставка та оплата — Нова Пошта, накладений платіж — BORO',
-      description:
-        'Доставка мангалів і буржуєк Новою Поштою по всій Україні. Оплата при отриманні (накладений платіж). Відправка 1–2 дні.',
-      jsonLd: [crumbsLd([{ label: 'Головна', to: '/' }, { label: 'Доставка та оплата', to: '/dostavka-ta-oplata/' }])],
-    },
-    {
-      path: '/obmin-i-povernennya/',
-      title: 'Обмін і повернення — BORO',
-      description: 'Умови обміну та повернення мангалів і буржуєк BORO: строки, порядок дій, гарантія до 2 років.',
-      jsonLd: [crumbsLd([{ label: 'Головна', to: '/' }, { label: 'Обмін і повернення', to: '/obmin-i-povernennya/' }])],
-    },
-    {
-      path: '/kontakty/',
-      title: 'Контакти — телефони, email, месенджери — BORO',
-      description: 'Звʼяжться з нами: телефон, email, Telegram, Instagram. Консультація щодо вибору мангала чи буржуйки — безкоштовно.',
-      jsonLd: [crumbsLd([{ label: 'Головна', to: '/' }, { label: 'Контакти', to: '/kontakty/' }])],
-    },
-  );
 
   return routes;
 }

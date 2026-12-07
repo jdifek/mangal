@@ -36,9 +36,9 @@ function Header({ categories }: { categories: ReturnType<typeof categoriesFor> }
     }
   }, [menuOpen]);
 
-  const stripped = location.pathname.replace(/^\/ru/, '') || '/';
-  const otherHref = lang === 'uk' ? `/ru${stripped === '/' ? '/' : stripped}` : stripped;
+  const stripped = location.pathname.replace(/^\/(uk|ru)(?=\/|$)/, '') || '/';
   const other: typeof lang = lang === 'uk' ? 'ru' : 'uk';
+  const otherHref = langPath(other, stripped);
 
   return (
     <header className="sticky top-0 z-40 border-b" style={{ borderColor: 'var(--c-border)', backgroundColor: 'rgba(250, 247, 242, 0.92)', backdropFilter: 'blur(10px)' }}>
