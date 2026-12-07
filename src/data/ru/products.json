@@ -1,0 +1,168 @@
+[
+  {
+    "id": "mangal-5mm-13sh",
+    "slug": "mangal-barbekyu-5-mm-posileniy-z-pidstavkoyu-pid-kazan",
+    "title": "Мангал-барбекю 5 мм усиленный с подставкой под казан на 13 шампуров",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 10750,
+    "oldPrice": 11900,
+    "recommended": 1,
+    "featured": true,
+    "model": "414С",
+    "short": "Усиленный мангал 5 мм с подставкой под казан, крышкой и 13 шампурами.",
+    "images": [
+      "https://images.pexels.com/photos/38346591/pexels-photo-38346591.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/11989697/pexels-photo-11989697.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "description": "Усиленный мангал-барбекю из листовой стали 5 мм — самая универсальная модель в линейке BORO. Толстые стенки равномерно отдают жар, не ведутся от температуры и служат десятилетиями. Подставка позволяет устанавливать казан до 12 л, а фигурная крышка с термометром превращает мангал в настоящую барбекю-печь: можно готовить не только шашлык, но и плов, рёбра и овощи на решётке.",
+    "specs": [
+      { "name": "Толщина стали", "value": "5 мм" },
+      { "name": "Количество шампуров", "value": "13 шт" },
+      { "name": "Размеры (Д×Ш×В)", "value": "80×35×90 см" },
+      { "name": "Вес", "value": "48 кг" },
+      { "name": "Термометр", "value": "Да" },
+      { "name": "Форма крышки", "value": "Трапециевидная" },
+      { "name": "Подставка под казан", "value": "Да, до 12 л" },
+      { "name": "Гарантия", "value": "2 года" }
+    ],
+    "reviewsMeta": { "rating": 4.9, "count": 23 }
+  },
+  {
+    "id": "mangal-rozborniy-6sh",
+    "slug": "rozbirniy-mangal-3-mm-na-6-shampuriv",
+    "title": "Мангал разборный 3 мм на 6 шампуров",
+    "category": "mangaly",
+    "subcategory": "rozbirni-mangaly",
+    "price": 3450,
+    "oldPrice": null,
+    "recommended": 2,
+    "featured": true,
+    "model": "101Р",
+    "short": "Компактный разборный мангал для выезда на природу. Собирается за 5 минут.",
+    "images": [
+      "https://images.pexels.com/photos/38843568/pexels-photo-38843568.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8707683/pexels-photo-8707683.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "description": "Лёгкий и надёжный разборный мангал для выездов на природу. Стенки из стали 3 мм хорошо держат жар и не ведутся после нескольких использований. Конструкция собирается без инструментов за 5 минут: никаких болтов и гаек — все элементы фиксируются в пазы. В разобранном виде мангал помещается в багажник легкового автомобиля.",
+    "specs": [
+      { "name": "Толщина стали", "value": "3 мм" },
+      { "name": "Количество шампуров", "value": "6 шт" },
+      { "name": "Размеры в сборе (Д×Ш×В)", "value": "60×30×55 см" },
+      { "name": "Вес", "value": "18 кг" },
+      { "name": "Время сборки", "value": "≈5 минут" },
+      { "name": "Гарантия", "value": "1 год" }
+    ],
+    "reviewsMeta": { "rating": 4.7, "count": 14 }
+  },
+  {
+    "id": "mangal-stacionarniy-10sh",
+    "slug": "stacionarniy-mangal-4-mm-z-kozirkom-na-10-shampuriv",
+    "title": "Мангал стационарный 4 мм с козырьком на 10 шампуров",
+    "category": "mangaly",
+    "subcategory": "stacionarni-mangaly",
+    "price": 8900,
+    "oldPrice": 9750,
+    "recommended": 3,
+    "featured": true,
+    "model": "210С",
+    "short": "Стационарный мангал с навесом, полкой и крюком для казана.",
+    "images": [
+      "https://images.pexels.com/photos/8250690/pexels-photo-8250690.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/12738462/pexels-photo-12738462.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "description": "Стационарный мангал для двора или беседки. Листовая сталь 4 мм, сплошносварные швы, козырёк от дождя, нижняя полка для дров и посуды, крюк под казан. Такой мангал становится центром отдыха на участке: на нём можно готовить шашлык, рёбра, рыбу и блюда в казане.",
+    "specs": [
+      { "name": "Толщина стали", "value": "4 мм" },
+      { "name": "Количество шампуров", "value": "10 шт" },
+      { "name": "Размеры (Д×Ш×В)", "value": "100×40×150 см (с козырьком)" },
+      { "name": "Вес", "value": "65 кг" },
+      { "name": "Козырёк", "value": "Да" },
+      { "name": "Полка для посуды", "value": "Да" },
+      { "name": "Гарантия", "value": "2 года" }
+    ],
+    "reviewsMeta": { "rating": 4.8, "count": 9 }
+  },
+  {
+    "id": "burzhuyka-garazhna",
+    "slug": "burzhuyka-garazhna-na-drovah-4-mm",
+    "title": "Буржуйка гаражная на дровах 4 мм",
+    "category": "burzhujky",
+    "subcategory": null,
+    "price": 5200,
+    "oldPrice": null,
+    "recommended": 4,
+    "featured": true,
+    "model": "310Г",
+    "short": "Компактная дровяная печь для гаража и мастерской. Прогревает до 20 м².",
+    "images": [
+      "https://images.pexels.com/photos/14545484/pexels-photo-14545484.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/6747098/pexels-photo-6747098.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "description": "Компактная буржуйка для гаража, мастерской или теплицы. Корпус из стали 4 мм не прогорает и долго отдаёт тепло после затухания. Верхняя часть выполняет роль варочной поверхности — можно вскипятить чайник или разогреть еду. Дымоходный патрубок 120 мм под стандартную трубу.",
+    "specs": [
+      { "name": "Толщина стали", "value": "4 мм" },
+      { "name": "Объём помещения", "value": "до 20 м²" },
+      { "name": "Размеры (Ш×Г×В)", "value": "45×35×60 см" },
+      { "name": "Вес", "value": "32 кг" },
+      { "name": "Дымоход", "value": "патрубок 120 мм" },
+      { "name": "Варочная поверхность", "value": "Да" },
+      { "name": "Гарантия", "value": "1 год" }
+    ],
+    "reviewsMeta": { "rating": 4.6, "count": 11 }
+  },
+  {
+    "id": "burzhuyka-varilochna",
+    "slug": "burzhuyka-z-varilnoyu-poverkhneyu-dlya-dachi",
+    "title": "Буржуйка с варочной поверхностью для дачи",
+    "category": "burzhujky",
+    "subcategory": "burzhujky-z-varilnoyu-poverkhneyu",
+    "price": 7400,
+    "oldPrice": 8200,
+    "recommended": 5,
+    "featured": false,
+    "model": "320Д",
+    "short": "Дачная печь с двумя конфорками и отсеком для дров.",
+    "images": [
+      "https://images.pexels.com/photos/11254187/pexels-photo-11254187.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/32653732/pexels-photo-32653732.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "description": "Дачная буржуйка с варочной поверхностью на две конфорки. Печь отапливает помещение до 25 м² и позволяет одновременно готовить еду. В нижней части — отсек для дров. Сталь 4–5 мм, съёмные конфорки, регулятор подачи воздуха для длительного горения.",
+    "specs": [
+      { "name": "Толщина стали", "value": "4–5 мм" },
+      { "name": "Объём помещения", "value": "до 25 м²" },
+      { "name": "Конфорки", "value": "2 шт, съёмные" },
+      { "name": "Размеры (Ш×Г×В)", "value": "60×40×75 см" },
+      { "name": "Вес", "value": "48 кг" },
+      { "name": "Гарантия", "value": "2 года" }
+    ],
+    "reviewsMeta": { "rating": 4.8, "count": 6 }
+  },
+  {
+    "id": "kazan-chugun-12l",
+    "slug": "kazan-chugunnij-12-litrov-z-kryshkoyu",
+    "title": "Казан чугунный 12 литров с крышкой",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2400,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "501К",
+    "short": "Литой чугунный казан 12 л с крышкой — для плова и блюд на огне.",
+    "images": [
+      "https://images.pexels.com/photos/8250334/pexels-photo-8250334.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/3619859/pexels-photo-3619859.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "description": "Классический литой чугунный казан на 12 литров с плотной крышкой. Толстые стенки равномерно прогреваются и долго держат тепло — плов, узвар и блюда на костях получаются насыщенными. Подходит для наших мангалов с подставкой под казан и для стационарных конструкций.",
+    "specs": [
+      { "name": "Материал", "value": "чугун, литьё" },
+      { "name": "Объём", "value": "12 л" },
+      { "name": "Диаметр", "value": "36 см" },
+      { "name": "Вес", "value": "9,5 кг" },
+      { "name": "Крышка", "value": "чугун, в комплекте" },
+      { "name": "Гарантия", "value": "1 год" }
+    ],
+    "reviewsMeta": { "rating": 4.9, "count": 8 }
+  }
+]

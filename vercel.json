@@ -1,44 +1,5 @@
 {
-  "rewrites": [
-    {
-      "source": "/uk/(.*)",
-      "destination": "/uk/$1"
-    },
-    {
-      "source": "/ru/(.*)",
-      "destination": "/ru/$1"
-    },
-    {
-      "source": "/",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
-  ],
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=3600"
-        }
-      ]
-    },
-    {
-      "source": "/uk/product/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400"
-        }
-      ]
-    }
-  ]
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "rewrites": [{ "source": "/((?!assets/).*)", "destination": "/404.html" }]
 }
