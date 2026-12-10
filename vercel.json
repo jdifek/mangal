@@ -8,14 +8,14 @@
       "statusCode": 301
     },
     {
-      "source": "/:path((?!uk(?:/|$)|ru(?:/|$)|assets/|404\\.html|favicon\\.svg|robots\\.txt|sitemap\\.xml).*)",
+      "source": "/:path((?!uk(?:/|$)|ru(?:/|$)|assets/|images/|404\\.html|favicon\\.svg|robots\\.txt|sitemap\\.xml).*)",
       "destination": "/uk/:path",
       "statusCode": 301
     }
   ],
   "rewrites": [
     {
-      "source": "/((?!assets/).*)",
+      "source": "/((?!assets/|images/).*)",
       "destination": "/404.html"
     }
   ]
