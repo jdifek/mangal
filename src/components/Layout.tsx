@@ -40,42 +40,46 @@ function Header({ categories }: { categories: ReturnType<typeof categoriesFor> }
   const other: typeof lang = lang === 'uk' ? 'ru' : 'uk';
   const otherHref = langPath(other, stripped);
 
+  // Общий размер квадратных кнопок: 40px на телефоне, 44px от sm
+  const iconBtn = 'shrink-0 inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-lg border transition-colors hover:border-[#c2410c] hover:text-[#c2410c]';
+
   return (
     <header className="sticky top-0 z-40 border-b" style={{ borderColor: 'var(--c-border)', backgroundColor: 'rgba(250, 247, 242, 0.92)', backdropFilter: 'blur(10px)' }}>
-      <div className="container-p flex items-center gap-6 py-3">
-        <Link to={lp('/')} className="shrink-0" aria-label={settings.site.name}>
+      <div className="container-p flex items-center gap-2 sm:gap-4 xl:gap-6 py-2 sm:py-3">
+        <Link to={lp('/')} className="min-w-0 overflow-hidden" aria-label={settings.site.name}>
           <LogoMark text={settings.site.logoText} />
         </Link>
 
-        <nav className="hidden md:flex items-center gap-1 text-[15px]" aria-label="Main menu">
+        <nav className="hidden lg:flex items-center gap-1 text-[15px]" aria-label="Main menu">
           {categories.map((cat) => (
-            <Link key={cat.slug} to={lp(`/cat/${cat.slug}/`)} className="px-3 py-2 rounded-md hover:bg-black/5 transition-colors">
+            <Link key={cat.slug} to={lp(`/cat/${cat.slug}/`)} className="px-2 xl:px-3 py-2 rounded-md whitespace-nowrap hover:bg-black/5 transition-colors">
               {cat.name}
             </Link>
           ))}
         </nav>
 
-        <div className="ml-auto flex items-center gap-3">
+        <div className="ml-auto shrink-0 flex items-center gap-1.5 sm:gap-3">
           <a
             href={`tel:${settings.site.phoneRaw}`}
-            className="hidden sm:flex items-center gap-2 text-[15px] font-medium hover:text-[#c2410c] transition-colors"
+            className="hidden sm:flex lg:hidden xl:flex items-center gap-2 whitespace-nowrap text-[15px] font-medium hover:text-[#c2410c] transition-colors"
           >
             <PhoneIcon width={17} height={17} />
             {settings.site.phone}
           </a>
+          {/* Уже 400px кнопку скрываем: есть плавающая кнопка звонка */}
           <button
             type="button"
             onClick={() => setCallModalOpen(true)}
-            className="btn-primary !px-4 !py-2 text-sm"
+            className="btn-primary max-[399px]:!hidden shrink-0 inline-flex items-center justify-center gap-2 whitespace-nowrap !p-0 w-10 h-10 sm:w-11 sm:h-11 md:w-auto md:!px-4 lg:w-11 lg:!px-0 xl:w-auto xl:!px-4 text-sm"
             aria-label={t.orderCall}
           >
             <PhoneIcon width={16} height={16} />
-            <span className="hidden sm:inline">{t.orderCall}</span>
+            <span className="hidden md:inline lg:hidden xl:inline">{t.orderCall}</span>
           </button>
           <button
             type="button"
             onClick={() => navigate(otherHref)}
-            className="text-sm font-semibold uppercase px-3 py-2 rounded-md border hover:border-[#c2410c] hover:text-[#c2410c] transition-colors"
+            className={`${iconBtn} text-sm font-semibold uppercase`}
             style={{ borderColor: 'var(--c-border)' }}
             aria-label="Switch language"
           >
@@ -83,7 +87,7 @@ function Header({ categories }: { categories: ReturnType<typeof categoriesFor> }
           </button>
           <button
             type="button"
-            className="relative inline-flex items-center justify-center w-11 h-11 rounded-lg border transition-colors hover:border-[#c2410c] hover:text-[#c2410c]"
+            className={`${iconBtn} relative`}
             style={{ borderColor: 'var(--c-border)' }}
             aria-label={t.cart}
             onClick={() => navigate(lp('/cart/'))}
@@ -100,7 +104,7 @@ function Header({ categories }: { categories: ReturnType<typeof categoriesFor> }
           </button>
           <button
             type="button"
-            className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border"
+            className={`${iconBtn} lg:!hidden`}
             style={{ borderColor: 'var(--c-border)' }}
             aria-label="Menu"
             aria-expanded={menuOpen}
@@ -114,7 +118,7 @@ function Header({ categories }: { categories: ReturnType<typeof categoriesFor> }
       </div>
 
       {menuOpen && (
-        <nav className="md:hidden border-t" style={{ borderColor: 'var(--c-border)' }} aria-label="Mobile menu">
+        <nav className="lg:hidden border-t max-h-[calc(100dvh-4rem)] overflow-y-auto" style={{ borderColor: 'var(--c-border)' }} aria-label="Mobile menu">
           <div className="container-p py-2 flex flex-col">
             {categories.map((cat) => (
               <Link key={cat.slug} to={lp(`/cat/${cat.slug}/`)} className="px-2 py-3 border-b last:border-b-0" style={{ borderColor: 'var(--c-border)' }}>

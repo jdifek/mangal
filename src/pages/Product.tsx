@@ -11,7 +11,7 @@ import { useCart } from '@/cart';
 
 export function ProductPage() {
   const { slug } = useParams<{ slug: string }>();
-  const { lang, t } = useI18n();
+  const { lang } = useI18n();
   const product = slug ? getProduct(lang, slug) : undefined;
   if (!product) return <NotFoundInline />;
   return <ProductView slug={product.slug} />;
@@ -26,11 +26,16 @@ function ProductView({ slug }: { slug: string }) {
   const [imgIdx, setImgIdx] = useState(0);
   const [qty, setQty] = useState(1);
 
+  const rating = product.reviewsMeta?.rating ?? 0;
+  const reviewsCount = product.reviewsMeta?.count ?? 0;
+  const images: string[] = product.images?.length ? product.images : ['/placeholder.svg'];
+  const specs = product.specs ?? [];
+
   usePageMeta({
     title: `${product.title} — ${formatPrice(product.price, lang)} — BORO`,
     description: product.short,
     canonicalPath: lp(`/product/${product.slug}/`),
-    ogImage: product.images[0],
+    ogImage: images[0],
   });
 
   useEffect(() => {
@@ -38,15 +43,17 @@ function ProductView({ slug }: { slug: string }) {
       '@context': 'https://schema.org',
       '@type': 'Product',
       name: product.title,
-      image: product.images,
+      image: images,
       description: product.description,
       sku: product.model,
       brand: { '@type': 'Brand', name: 'BORO' },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: product.reviewsMeta.rating,
-        reviewCount: product.reviewsMeta.count,
-      },
+      ...(reviewsCount > 0 && {
+        aggregateRating: {
+          '@type': 'AggregateRating',
+          ratingValue: rating,
+          reviewCount: reviewsCount,
+        },
+      }),
       offers: {
         '@type': 'Offer',
         url: `https://mangal-burzhuyka.com.ua${lp(`/product/${product.slug}/`)}`,
@@ -55,7 +62,8 @@ function ProductView({ slug }: { slug: string }) {
         availability: 'https://schema.org/InStock',
       },
     }, 'ld-product');
-  }, [product, lp]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [product, lang]);
 
   const crumbs = [
     { label: t.home, to: lp('/') },
@@ -69,8 +77,8 @@ function ProductView({ slug }: { slug: string }) {
 
   const anchors = [
     { id: 'opys', label: t.description },
-    { id: 'kharakterystyky', label: t.specs },
-    { id: 'vidguky', label: `${t.reviews} (${product.reviewsMeta.count})` },
+    ...(specs.length ? [{ id: 'kharakterystyky', label: t.specs }] : []),
+    { id: 'vidguky', label: `${t.reviews} (${reviewsCount})` },
     { id: 'dostavka', label: t.deliveryPayment },
   ];
 
@@ -84,11 +92,11 @@ function ProductView({ slug }: { slug: string }) {
             <div className="grid md:grid-cols-2">
               <div className="p-4 md:p-6">
                 <div className="aspect-[4/3] overflow-hidden rounded-lg mb-3" style={{ backgroundColor: '#efe9df' }}>
-                  <img src={product.images[imgIdx]} alt={product.title} className="w-full h-full object-cover" />
+                  <img src={images[imgIdx] ?? images[0]} alt={product.title} className="w-full h-full object-cover" />
                 </div>
-                {product.images.length > 1 && (
-                  <div className="flex gap-2">
-                    {product.images.map((src, i) => (
+                {images.length > 1 && (
+                  <div className="flex flex-wrap gap-2">
+                    {images.map((src, i) => (
                       <button
                         key={i}
                         type="button"
@@ -127,7 +135,7 @@ function ProductView({ slug }: { slug: string }) {
                           slug: product.slug,
                           title: product.title,
                           price: product.price,
-                          image: product.images[0],
+                          image: images[0],
                         },
                         qty,
                       )
@@ -162,19 +170,21 @@ function ProductView({ slug }: { slug: string }) {
             <div className="prose-seo"><p>{product.description}</p></div>
           </section>
 
-          <section id="kharakterystyky" className="card p-6 md:p-8 mb-6 scroll-mt-24">
-            <h2 className="text-2xl mb-4">{t.specs}</h2>
-            <table className="w-full max-w-xl">
-              <tbody>
-                {product.specs.map((s, i) => (
-                  <tr key={i} className="border-b last:border-b-0" style={{ borderColor: 'var(--c-border)' }}>
-                    <td className="py-2 pr-4" style={{ color: 'var(--c-muted)' }}>{s.name}</td>
-                    <td className="py-2 font-medium">{s.value}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </section>
+          {specs.length > 0 && (
+            <section id="kharakterystyky" className="card p-6 md:p-8 mb-6 scroll-mt-24">
+              <h2 className="text-2xl mb-4">{t.specs}</h2>
+              <table className="w-full max-w-xl">
+                <tbody>
+                  {specs.map((s, i) => (
+                    <tr key={i} className="border-b last:border-b-0" style={{ borderColor: 'var(--c-border)' }}>
+                      <td className="py-2 pr-4" style={{ color: 'var(--c-muted)' }}>{s.name}</td>
+                      <td className="py-2 font-medium">{s.value}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </section>
+          )}
 
           <section id="vidguky" className="card p-6 md:p-8 mb-6 scroll-mt-24">
             <h2 className="text-2xl mb-4">{t.reviews}</h2>

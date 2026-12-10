@@ -1,168 +1,3682 @@
 [
   {
-    "id": "mangal-5mm-13sh",
-    "slug": "mangal-barbekyu-5-mm-posileniy-z-pidstavkoyu-pid-kazan",
-    "title": "Мангал-барбекю 5 мм посилений з підставкою під казан на 13 шампурів",
+    "id": "ml001",
+    "slug": "avtomatychna-shashlychnytsya-pid-6-shampuriv-ml001",
+    "title": "Автоматична шашличниця під 6 шампурів",
     "category": "mangaly",
     "subcategory": null,
-    "price": 10750,
-    "oldPrice": 11900,
-    "recommended": 1,
-    "featured": true,
-    "model": "414С",
-    "short": "Посилений мангал 5 мм з підставкою під казан, кришкою та 13 шампурами.",
-    "images": [
-      "https://images.pexels.com/photos/38346591/pexels-photo-38346591.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/11989697/pexels-photo-11989697.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    ],
-    "description": "Посилений мангал-барбекю з листової сталі 5 мм — найбільш універсальна модель у лінійці BORO. Товсті стінки рівномірно віддають жар, не ведуться від температури та служать десятиліттями. Підставка дозволяє встановлювати казан до 12 л, а фігурна кришка з термометром перетворює мангал у справжню барбекю-піч: можна готувати не лише шашлик, а й плов, ребра та овочі на решітці.",
-    "specs": [
-      { "name": "Товщина сталі", "value": "5 мм" },
-      { "name": "Кількість шампурів", "value": "13 шт" },
-      { "name": "Розміри (Д×Ш×В)", "value": "80×35×90 см" },
-      { "name": "Вага", "value": "48 кг" },
-      { "name": "Термометр", "value": "Так" },
-      { "name": "Форма кришки", "value": "Трапецевидна" },
-      { "name": "Підставка під казан", "value": "Так, до 12 л" },
-      { "name": "Гарантія", "value": "2 роки" }
-    ],
-    "reviewsMeta": { "rating": 4.9, "count": 23 }
-  },
-  {
-    "id": "mangal-rozborniy-6sh",
-    "slug": "rozbirniy-mangal-3-mm-na-6-shampuriv",
-    "title": "Мангал розбірний 3 мм на 6 шампурів",
-    "category": "mangaly",
-    "subcategory": "rozbirni-mangaly",
-    "price": 3450,
+    "price": 1560,
     "oldPrice": null,
-    "recommended": 2,
-    "featured": true,
-    "model": "101Р",
-    "short": "Компактний розбірний мангал для виїзду на природу. Збирається за 5 хвилин.",
-    "images": [
-      "https://images.pexels.com/photos/38843568/pexels-photo-38843568.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/8707683/pexels-photo-8707683.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    ],
-    "description": "Легкий та надійний розбірний мангал для виїздів на природу. Стінки з сталі 3 мм добре тримають жар та не ведуться після декількох використань. Конструкція збирається без інструментів за 5 хвилин: жодних болтів та гайок — усі елементи фіксуються в пази. У розібраному вигляді мангал поміщається у багажник легкової автівки.",
-    "specs": [
-      { "name": "Товщина сталі", "value": "3 мм" },
-      { "name": "Кількість шампурів", "value": "6 шт" },
-      { "name": "Розміри в зборі (Д×Ш×В)", "value": "60×30×55 см" },
-      { "name": "Вага", "value": "18 кг" },
-      { "name": "Час збирання", "value": "≈5 хвилин" },
-      { "name": "Гарантія", "value": "1 рік" }
-    ],
-    "reviewsMeta": { "rating": 4.7, "count": 14 }
-  },
-  {
-    "id": "mangal-stacionarniy-10sh",
-    "slug": "stacionarniy-mangal-4-mm-z-kozirkom-na-10-shampuriv",
-    "title": "Мангал стаціонарний 4 мм з козирком на 10 шампурів",
-    "category": "mangaly",
-    "subcategory": "stacionarni-mangaly",
-    "price": 8900,
-    "oldPrice": 9750,
-    "recommended": 3,
-    "featured": true,
-    "model": "210С",
-    "short": "Стаціонарний мангал з дахом, полицею та гаком для казана.",
-    "images": [
-      "https://images.pexels.com/photos/8250690/pexels-photo-8250690.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/12738462/pexels-photo-12738462.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    ],
-    "description": "Стаціонарний мангал для двору чи альтанки. Листова сталь 4 мм, суцільнозварні шви, козирок від дощу, нижня полиця для дров та посуду, гак під казан. Такий мангал стає центром відпочинку на ділянці: на ньому можна готувати шашлик, ребра, рибу та страви в казані.",
-    "specs": [
-      { "name": "Товщина сталі", "value": "4 мм" },
-      { "name": "Кількість шампурів", "value": "10 шт" },
-      { "name": "Розміри (Д×Ш×В)", "value": "100×40×150 см (з козирком)" },
-      { "name": "Вага", "value": "65 кг" },
-      { "name": "Козирок", "value": "Так" },
-      { "name": "Полиця для посуду", "value": "Так" },
-      { "name": "Гарантія", "value": "2 роки" }
-    ],
-    "reviewsMeta": { "rating": 4.8, "count": 9 }
-  },
-  {
-    "id": "burzhuyka-garazhna",
-    "slug": "burzhuyka-garazhna-na-drovah-4-mm",
-    "title": "Буржуйка гаражна на дровах 4 мм",
-    "category": "burzhujky",
-    "subcategory": null,
-    "price": 5200,
-    "oldPrice": null,
-    "recommended": 4,
-    "featured": true,
-    "model": "310Г",
-    "short": "Компактна дров'яна піч для гаража та майстерні. Прогріває до 20 м².",
-    "images": [
-      "https://images.pexels.com/photos/14545484/pexels-photo-14545484.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/6747098/pexels-photo-6747098.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    ],
-    "description": "Компактна буржуйка для гаража, майстерні або теплиці. Корпус з сталі 4 мм не прогоряє та довго віддає тепло після затухання. Верхня частина виконує роль варильної поверхні — можна закип'ятити чайник або розігріти їжу. Димохідний патрубок 120 мм під стандартну трубу.",
-    "specs": [
-      { "name": "Товщина сталі", "value": "4 мм" },
-      { "name": "Об'єм приміщення", "value": "до 20 м²" },
-      { "name": "Розміри (Ш×Г×В)", "value": "45×35×60 см" },
-      { "name": "Вага", "value": "32 кг" },
-      { "name": "Димохід", "value": "патрубок 120 мм" },
-      { "name": "Варильна поверхня", "value": "Так" },
-      { "name": "Гарантія", "value": "1 рік" }
-    ],
-    "reviewsMeta": { "rating": 4.6, "count": 11 }
-  },
-  {
-    "id": "burzhuyka-varilochna",
-    "slug": "burzhuyka-z-varilnoyu-poverkhneyu-dlya-dachi",
-    "title": "Буржуйка з варильною поверхнею для дачі",
-    "category": "burzhujky",
-    "subcategory": "burzhujky-z-varilnoyu-poverkhneyu",
-    "price": 7400,
-    "oldPrice": 8200,
-    "recommended": 5,
+    "recommended": null,
     "featured": false,
-    "model": "320Д",
-    "short": "Дачна піч з двома конфорками та відсіком для дров.",
+    "model": "ML001",
+    "short": "Автоматична шашличниця під 6 шампурів. Працює від павербанку, Моторчик в комплекті, Довжина: 41см,.",
     "images": [
-      "https://images.pexels.com/photos/11254187/pexels-photo-11254187.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/32653732/pexels-photo-32653732.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "/images/products/ml001-1.jpg",
+      "/images/products/ml001-2.jpg",
+      "/images/products/ml001-3.jpg",
+      "/images/products/ml001-4.jpg",
+      "/images/products/ml001-5.jpg"
     ],
-    "description": "Дачна буржуйка з варильною поверхнею на дві конфорки. Піч опалює приміщення до 25 м² та дозволяє одночасно готувати їжу. У нижній частині — відсік для дров. Сталь 4–5 мм, знімні конфорки, регулятор подачі повітря для тривалого горіння.",
+    "description": "Автоматична шашличниця під 6 шампурів. Працює від павербанку. Моторчик в комплекті. Довжина: 41см,. Ширина: 32см. Товщина: 2мм. Товщина шестерні: 3мм.",
     "specs": [
-      { "name": "Товщина сталі", "value": "4–5 мм" },
-      { "name": "Об'єм приміщення", "value": "до 25 м²" },
-      { "name": "Конфорки", "value": "2 шт, знімні" },
-      { "name": "Розміри (Ш×Г×В)", "value": "60×40×75 см" },
-      { "name": "Вага", "value": "48 кг" },
-      { "name": "Гарантія", "value": "2 роки" }
+      {
+        "name": "Довжина",
+        "value": "41см,"
+      },
+      {
+        "name": "Ширина",
+        "value": "32см"
+      },
+      {
+        "name": "Товщина",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      }
     ],
-    "reviewsMeta": { "rating": 4.8, "count": 6 }
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
   },
   {
-    "id": "kazan-chugun-12l",
-    "slug": "kazan-chugunnij-12-litrov-z-kryshkoyu",
-    "title": "Казан чавунний 12 літрів з кришкою",
+    "id": "ml002",
+    "slug": "avtomatychna-shashlychnytsya-pid-8-shampuriv-ml002",
+    "title": "Автоматична шашличниця під 8 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 1670,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML002",
+    "short": "Автоматична шашличниця під 8 шампурів. Працює від павербанку, Моторчик в комплекті, Довжина: 54см,.",
+    "images": [
+      "/images/products/ml002-1.jpg",
+      "/images/products/ml002-2.jpg",
+      "/images/products/ml002-3.jpg",
+      "/images/products/ml002-4.jpg",
+      "/images/products/ml002-5.jpg"
+    ],
+    "description": "Автоматична шашличниця під 8 шампурів. Працює від павербанку. Моторчик в комплекті. Довжина: 54см,. Ширина: 32см. Товщина: 2мм. Товщина шестерні: 3мм.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "54см,"
+      },
+      {
+        "name": "Ширина",
+        "value": "32см"
+      },
+      {
+        "name": "Товщина",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml003",
+    "slug": "avtomatychna-shashlychnytsya-pid-10-shampuriv-ml003",
+    "title": "Автоматична шашличниця під 10 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2320,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML003",
+    "short": "Автоматична шашличниця під 10 шампурів. Працює від павербанку, 2 моторчика в комплекті, Довжина: 72см.",
+    "images": [
+      "/images/products/ml003-1.jpg",
+      "/images/products/ml003-2.jpg",
+      "/images/products/ml003-3.jpg",
+      "/images/products/ml003-4.jpg",
+      "/images/products/ml003-5.jpg"
+    ],
+    "description": "Автоматична шашличниця під 10 шампурів. Працює від павербанку. 2 моторчика в комплекті. Довжина: 72см. Ширина: 32см. Товщина металу: 2мм. Товщина шестерні: 3мм.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "72см"
+      },
+      {
+        "name": "Ширина",
+        "value": "32см"
+      },
+      {
+        "name": "Товщина металу",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml004",
+    "slug": "avtomatychna-shashlychnytsya-pid-12-shampuriv-ml004",
+    "title": "Автоматична шашличниця під 12 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2460,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML004",
+    "short": "Автоматична шашличниця під 12 шампурів. Працює від павербанку, 2 моторчика в комплекті, Довжина: 84см.",
+    "images": [
+      "/images/products/ml004-1.jpg",
+      "/images/products/ml004-2.jpg",
+      "/images/products/ml004-3.jpg",
+      "/images/products/ml004-4.jpg",
+      "/images/products/ml004-5.jpg"
+    ],
+    "description": "Автоматична шашличниця під 12 шампурів. Працює від павербанку. 2 моторчика в комплекті. Довжина: 84см. Ширина: 32см. Товщина металу: 2мм. Товщина шестерні: 3мм.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "84см"
+      },
+      {
+        "name": "Ширина",
+        "value": "32см"
+      },
+      {
+        "name": "Товщина металу",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml005",
+    "slug": "avtomatychna-shashlychnytsya-pid-6-shampuriv-z-nerzhaviyuchoyi-stali-ml005",
+    "title": "Автоматична шашличниця під 6 шампурів з нержавіючої сталі",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2040,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML005",
+    "short": "Автоматична шашличниця під 6 шампурів з нержавіючої сталі. Правцює від павербанку, Мотор в комплекті, Довжина: 41см.",
+    "images": [
+      "/images/products/ml005-1.jpg",
+      "/images/products/ml005-2.jpg",
+      "/images/products/ml005-3.jpg",
+      "/images/products/ml005-4.jpg",
+      "/images/products/ml005-5.jpg"
+    ],
+    "description": "Автоматична шашличниця під 6 шампурів з нержавіючої сталі. Правцює від павербанку. Мотор в комплекті. Довжина: 41см. Ширина: 32см. Товщина: 2мм. Товщина шестерні: 3мм. Матеріал: нержавіюча сталь.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "41см"
+      },
+      {
+        "name": "Ширина",
+        "value": "32см"
+      },
+      {
+        "name": "Товщина",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      },
+      {
+        "name": "Матеріал",
+        "value": "нержавіюча сталь"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml006",
+    "slug": "avtomatychna-shashlychnytsya-pid-8-shampuriv-z-nerzhaviyuchoyi-stali-ml006",
+    "title": "Автоматична шашличниця під 8 шампурів з нержавіючої сталі",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2520,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML006",
+    "short": "Автоматична шашличниця під 8 шампурів з нержавіючої сталі. Правцює від павербанку, Мотор в комплекті, Довжина: 54см.",
+    "images": [
+      "/images/products/ml006-1.jpg",
+      "/images/products/ml006-2.jpg",
+      "/images/products/ml006-3.jpg",
+      "/images/products/ml006-4.jpg",
+      "/images/products/ml006-5.jpg"
+    ],
+    "description": "Автоматична шашличниця під 8 шампурів з нержавіючої сталі. Правцює від павербанку. Мотор в комплекті. Довжина: 54см. Ширина: 32см. Товщина: 2мм. Товщина шестерні: 3мм. Матеріал: нержавіюча сталь.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "54см"
+      },
+      {
+        "name": "Ширина",
+        "value": "32см"
+      },
+      {
+        "name": "Товщина",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      },
+      {
+        "name": "Матеріал",
+        "value": "нержавіюча сталь"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml007",
+    "slug": "avtomatychna-shashlychnytsya-pid-10-shampuriv-z-nerzhaviyuchoyi-stali-ml007",
+    "title": "Автоматична шашличниця під 10 шампурів з нержавіючої сталі",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3120,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML007",
+    "short": "Автоматична шашличниця під 10 шампурів з нержавіючої сталі. 2 моторчика в комплекті, Довжина: 72см, Ширина: 32см.",
+    "images": [
+      "/images/products/ml007-1.jpg",
+      "/images/products/ml007-2.jpg",
+      "/images/products/ml007-3.jpg",
+      "/images/products/ml007-4.jpg",
+      "/images/products/ml007-5.jpg"
+    ],
+    "description": "Автоматична шашличниця під 10 шампурів з нержавіючої сталі. 2 моторчика в комплекті. Довжина: 72см. Ширина: 32см. Матеріал: нержавіюча сталь. Товщина металу: 2мм. Товщина шестерні: 3мм.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "72см"
+      },
+      {
+        "name": "Ширина",
+        "value": "32см"
+      },
+      {
+        "name": "Матеріал",
+        "value": "нержавіюча сталь"
+      },
+      {
+        "name": "Товщина металу",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml008",
+    "slug": "avtomatychna-shashlychnytsya-pid-12-shampuriv-z-nerzhaviyuchoyi-stali-ml008",
+    "title": "Автоматична шашличниця під 12 шампурів з нержавіючої сталі",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3790,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML008",
+    "short": "Автоматична шашличниця під 12 шампурів з нержавіючої сталі. 2 моторчика в комплекті, Довжина: 84см, Ширина: 32см.",
+    "images": [
+      "/images/products/ml008-1.jpg",
+      "/images/products/ml008-2.jpg",
+      "/images/products/ml008-3.jpg",
+      "/images/products/ml008-4.jpg",
+      "/images/products/ml008-5.jpg"
+    ],
+    "description": "Автоматична шашличниця під 12 шампурів з нержавіючої сталі. 2 моторчика в комплекті. Довжина: 84см. Ширина: 32см. Матеріал: нержавіюча сталь. Товщина металу: 2мм. Товщина шестерні: 3мм.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "84см"
+      },
+      {
+        "name": "Ширина",
+        "value": "32см"
+      },
+      {
+        "name": "Матеріал",
+        "value": "нержавіюча сталь"
+      },
+      {
+        "name": "Товщина металу",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml009",
+    "slug": "avto-barbekyu-pid-6-shampuriv-z-rehulyuvannyam-shyryny-ml009",
+    "title": "Авто-барбекю під 6 шампурів з регулюванням ширини",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 1920,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML009",
+    "short": "Авто-барбекю під 6 шампурів з регулюванням ширини. Працює від павербанку, Моторчик в комплекті, Довжина: 41см.",
+    "images": [
+      "/images/products/ml009-1.jpg",
+      "/images/products/ml009-2.jpg",
+      "/images/products/ml009-3.jpg",
+      "/images/products/ml009-4.jpg",
+      "/images/products/ml009-5.jpg"
+    ],
+    "description": "Авто-барбекю під 6 шампурів з регулюванням ширини. Працює від павербанку. Моторчик в комплекті. Довжина: 41см. Ширина: від 250 мм до 450 мм. Товщина: 2мм. Товщина шестерні: 3мм. Ніжки з'ємні: 4ШТ по 25см.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "41см"
+      },
+      {
+        "name": "Ширина",
+        "value": "від 250 мм до 450 мм"
+      },
+      {
+        "name": "Товщина",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      },
+      {
+        "name": "Ніжки з'ємні",
+        "value": "4ШТ по 25см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml010",
+    "slug": "avto-barbekyu-pid-8-shampuriv-z-rehulyuvannyam-shyryny-ml010",
+    "title": "Авто-барбекю під 8 шампурів з регулюванням ширини",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2100,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML010",
+    "short": "Авто-барбекю під 8 шампурів з регулюванням ширини. Працює від павербанку, Моторчик в комплекті, Довжина: 54см.",
+    "images": [
+      "/images/products/ml010-1.jpg",
+      "/images/products/ml010-2.jpg",
+      "/images/products/ml010-3.jpg",
+      "/images/products/ml010-4.jpg",
+      "/images/products/ml010-5.jpg"
+    ],
+    "description": "Авто-барбекю під 8 шампурів з регулюванням ширини. Працює від павербанку. Моторчик в комплекті. Довжина: 54см. Ширина: від 250 мм до 450 мм. Товщина: 2мм. Товщина шестерні: 3мм. Ніжки з'ємні: 4ШТ по 25см.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "54см"
+      },
+      {
+        "name": "Ширина",
+        "value": "від 250 мм до 450 мм"
+      },
+      {
+        "name": "Товщина",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      },
+      {
+        "name": "Ніжки з'ємні",
+        "value": "4ШТ по 25см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml011",
+    "slug": "avto-barbekyu-pid-10-shampuriv-z-rehulyuvannyam-shyryny-ml011",
+    "title": "Авто-барбекю під 10 шампурів з регулюванням ширини",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2820,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML011",
+    "short": "Авто-барбекю під 10 шампурів з регулюванням ширини. Працює від павербанку, 2 моторчика в комплекті, Довжина: 72см.",
+    "images": [
+      "/images/products/ml011-1.jpg",
+      "/images/products/ml011-2.jpg",
+      "/images/products/ml011-3.jpg",
+      "/images/products/ml011-4.jpg",
+      "/images/products/ml011-5.jpg"
+    ],
+    "description": "Авто-барбекю під 10 шампурів з регулюванням ширини. Працює від павербанку. 2 моторчика в комплекті. Довжина: 72см. Ширина: від 250 мм до 450 мм. Товщина: 2мм. Товщина шестерні: 3мм. Ніжки з'ємні: 4ШТ по 25см.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "72см"
+      },
+      {
+        "name": "Ширина",
+        "value": "від 250 мм до 450 мм"
+      },
+      {
+        "name": "Товщина",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      },
+      {
+        "name": "Ніжки з'ємні",
+        "value": "4ШТ по 25см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml012",
+    "slug": "avto-barbekyu-pid-12-shampuriv-z-rehulyuvannyam-shyryny-ml012",
+    "title": "Авто-барбекю під 12 шампурів з регулюванням ширини",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3240,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML012",
+    "short": "Авто-барбекю під 12 шампурів з регулюванням ширини. Працює від павербанку, 2 моторчика в комплекті, Довжина: 84см.",
+    "images": [
+      "/images/products/ml012-1.jpg",
+      "/images/products/ml012-2.jpg",
+      "/images/products/ml012-3.jpg",
+      "/images/products/ml012-4.jpg",
+      "/images/products/ml012-5.jpg"
+    ],
+    "description": "Авто-барбекю під 12 шампурів з регулюванням ширини. Працює від павербанку. 2 моторчика в комплекті. Довжина: 84см. Ширина: від 250 мм до 450 мм. Товщина: 2мм. Товщина шестерні: 3мм. Ніжки з'ємні: 4ШТ по 25см.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "84см"
+      },
+      {
+        "name": "Ширина",
+        "value": "від 250 мм до 450 мм"
+      },
+      {
+        "name": "Товщина",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      },
+      {
+        "name": "Ніжки з'ємні",
+        "value": "4ШТ по 25см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml013",
+    "slug": "avto-barbekyu-pid-6-shampuriv-z-nerzhaviyuchoyi-stali-z-rehulyuvannyam-shyryny-ml013",
+    "title": "Авто-барбекю під 6 шампурів з нержавіючої сталі з регулюванням ширини",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2450,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML013",
+    "short": "Авто-барбекю під 6 шампурів з нержавіючої сталі з регулюванням ширини. Працює від павербанку, Моторчик в комплекті, Довжина: 41см.",
+    "images": [
+      "/images/products/ml013-1.jpg",
+      "/images/products/ml013-2.jpg",
+      "/images/products/ml013-3.jpg",
+      "/images/products/ml013-4.jpg",
+      "/images/products/ml013-5.jpg"
+    ],
+    "description": "Авто-барбекю під 6 шампурів з нержавіючої сталі з регулюванням ширини. Працює від павербанку. Моторчик в комплекті. Довжина: 41см. Ширина: від 250 мм до 450 мм. Товщина: 2мм. Товщина шестерні: 3мм. Матеріал: нержавіюча сталь. Ніжки з'ємні: 4ШТ по 25см.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "41см"
+      },
+      {
+        "name": "Ширина",
+        "value": "від 250 мм до 450 мм"
+      },
+      {
+        "name": "Товщина",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      },
+      {
+        "name": "Матеріал",
+        "value": "нержавіюча сталь"
+      },
+      {
+        "name": "Ніжки з'ємні",
+        "value": "4ШТ по 25см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml014",
+    "slug": "avto-barbekyu-pid-8-shampuriv-z-nerzhaviyuchoyi-stali-z-rehulyuvannyam-shyryny-ml014",
+    "title": "Авто-барбекю під 8 шампурів з нержавіючої сталі з регулюванням ширини",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2920,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML014",
+    "short": "Авто-барбекю під 8 шампурів з нержавіючої сталі з регулюванням ширини. Працює від павербанку, Моторчик в комплекті, Довжина: 54см.",
+    "images": [
+      "/images/products/ml014-1.jpg",
+      "/images/products/ml014-2.jpg",
+      "/images/products/ml014-3.jpg",
+      "/images/products/ml014-4.jpg",
+      "/images/products/ml014-5.jpg"
+    ],
+    "description": "Авто-барбекю під 8 шампурів з нержавіючої сталі з регулюванням ширини. Працює від павербанку. Моторчик в комплекті. Довжина: 54см. Ширина: від 250 мм до 450 мм. Товщина: 2мм. Товщина шестерні: 3мм. Матеріал: нержавіюча сталь. Ніжки з'ємні: 4ШТ по 25см.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "54см"
+      },
+      {
+        "name": "Ширина",
+        "value": "від 250 мм до 450 мм"
+      },
+      {
+        "name": "Товщина",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      },
+      {
+        "name": "Матеріал",
+        "value": "нержавіюча сталь"
+      },
+      {
+        "name": "Ніжки з'ємні",
+        "value": "4ШТ по 25см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml015",
+    "slug": "avto-barbekyu-pid-10-shampuriv-z-nerzhaviyuchoyi-stali-z-rehulyuvannyam-shyryny-ml015",
+    "title": "Авто-барбекю під 10 шампурів з нержавіючої сталі з регулюванням ширини",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3670,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML015",
+    "short": "Авто-барбекю під 10 шампурів з нержавіючої сталі з регулюванням ширини. Працює від павербанку, 2 моторчика в комплекті, Довжина: 72см.",
+    "images": [
+      "/images/products/ml015-1.jpg",
+      "/images/products/ml015-2.jpg",
+      "/images/products/ml015-3.jpg",
+      "/images/products/ml015-4.jpg",
+      "/images/products/ml015-5.jpg"
+    ],
+    "description": "Авто-барбекю під 10 шампурів з нержавіючої сталі з регулюванням ширини. Працює від павербанку. 2 моторчика в комплекті. Довжина: 72см. Ширина: від 250 мм до 450 мм. Товщина: 2мм. Товщина шестерні: 3мм. Матеріал: нержавіюча сталь. Ніжки з'ємні: 4ШТ по 25см.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "72см"
+      },
+      {
+        "name": "Ширина",
+        "value": "від 250 мм до 450 мм"
+      },
+      {
+        "name": "Товщина",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      },
+      {
+        "name": "Матеріал",
+        "value": "нержавіюча сталь"
+      },
+      {
+        "name": "Ніжки з'ємні",
+        "value": "4ШТ по 25см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml016",
+    "slug": "avto-barbekyu-pid-12-shampuriv-z-nerzhaviyuchoyi-stali-z-rehulyuvannyam-shyryny-ml016",
+    "title": "Авто-барбекю під 12 шампурів з нержавіючої сталі з регулюванням ширини",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 4420,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML016",
+    "short": "Авто-барбекю під 12 шампурів з нержавіючої сталі з регулюванням ширини. Працює від павербанку, 2 моторчика в комплекті, Довжина: 84см.",
+    "images": [
+      "/images/products/ml016-1.jpg",
+      "/images/products/ml016-2.jpg",
+      "/images/products/ml016-3.jpg",
+      "/images/products/ml016-4.jpg",
+      "/images/products/ml016-5.jpg"
+    ],
+    "description": "Авто-барбекю під 12 шампурів з нержавіючої сталі з регулюванням ширини. Працює від павербанку. 2 моторчика в комплекті. Довжина: 84см. Ширина: від 250 мм до 450 мм. Товщина: 2мм. Товщина шестерні: 3мм. Матеріал: нержавіюча сталь. Ніжки з'ємні: 4ШТ по 25см.",
+    "specs": [
+      {
+        "name": "Довжина",
+        "value": "84см"
+      },
+      {
+        "name": "Ширина",
+        "value": "від 250 мм до 450 мм"
+      },
+      {
+        "name": "Товщина",
+        "value": "2мм"
+      },
+      {
+        "name": "Товщина шестерні",
+        "value": "3мм"
+      },
+      {
+        "name": "Матеріал",
+        "value": "нержавіюча сталь"
+      },
+      {
+        "name": "Ніжки з'ємні",
+        "value": "4ШТ по 25см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml019",
+    "slug": "manhal-ramka-na-6-shampuriv-rozbirna-z-nerzhaviyky-ml019",
+    "title": "Мангал РАМКА на 6 шампурів (розбірна) з нержавійки",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 550,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML019",
+    "short": "Мангал РАМКА на 6 шампурів (розбірна) з нержавійки. товщина металу: 2мм, ніжки по: 35см - 4ШТ, бокові планки по: 40см - 2ШТ.",
+    "images": [
+      "/images/products/ml019-1.jpg",
+      "/images/products/ml019-2.jpg",
+      "/images/products/ml019-3.jpg",
+      "/images/products/ml019-4.jpg",
+      "/images/products/ml019-5.jpg"
+    ],
+    "description": "Мангал РАМКА на 6 шампурів (розбірна) з нержавійки. товщина металу: 2мм. ніжки по: 35см - 4ШТ. бокові планки по: 40см - 2ШТ.",
+    "specs": [
+      {
+        "name": "товщина металу",
+        "value": "2мм"
+      },
+      {
+        "name": "ніжки по",
+        "value": "35см - 4ШТ"
+      },
+      {
+        "name": "бокові планки по",
+        "value": "40см - 2ШТ"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml021",
+    "slug": "manhal-rozbirnyy-nyzkyy-avtomatychnyy-pid-6-shampuriv-ml021",
+    "title": "Мангал розбірний низький автоматичний під 6 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3170,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML021",
+    "short": "Мангал розбірний низький автоматичний під 6 шампурів. фарбований чорною вогнетривкою фарбою, висота: 44см / ширина: 33см, довжина: 40см / глибина: 17 см.",
+    "images": [
+      "/images/products/ml021-1.jpg",
+      "/images/products/ml021-2.jpg",
+      "/images/products/ml021-3.jpg",
+      "/images/products/ml021-4.jpg",
+      "/images/products/ml021-5.jpg"
+    ],
+    "description": "Мангал розбірний низький автоматичний під 6 шампурів. фарбований чорною вогнетривкою фарбою. висота: 44см / ширина: 33см. довжина: 40см / глибина: 17 см. товщина: 3мм. в комплекті: 1 моторчик (працює від павербанку). Вага: 13кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 33см"
+      },
+      {
+        "name": "довжина",
+        "value": "40см / глибина: 17 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "в комплекті",
+        "value": "1 моторчик (працює від павербанку)"
+      },
+      {
+        "name": "Вага",
+        "value": "13кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml022",
+    "slug": "manhal-rozbirnyy-nyzkyy-avtomatychnyy-pid-8-shampuriv-ml022",
+    "title": "Мангал розбірний низький автоматичний під 8 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3620,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML022",
+    "short": "Мангал розбірний низький автоматичний під 8 шампурів. фарбований чорною вогнетривкою фарбою, висота: 44см / ширина: 33см, довжина: 53см / глибина: 17 см.",
+    "images": [
+      "/images/products/ml022-1.jpg",
+      "/images/products/ml022-2.jpg",
+      "/images/products/ml022-3.jpg",
+      "/images/products/ml022-4.jpg",
+      "/images/products/ml022-5.jpg"
+    ],
+    "description": "Мангал розбірний низький автоматичний під 8 шампурів. фарбований чорною вогнетривкою фарбою. висота: 44см / ширина: 33см. довжина: 53см / глибина: 17 см. товщина: 3мм. товщина: 3мм. в комплекті: 1 моторчик (працює від павербанку). Вага: 15кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 33см"
+      },
+      {
+        "name": "довжина",
+        "value": "53см / глибина: 17 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "в комплекті",
+        "value": "1 моторчик (працює від павербанку)"
+      },
+      {
+        "name": "Вага",
+        "value": "15кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml025",
+    "slug": "manhal-rozbirnyy-nyzkyy-avtomatychnyy-z-nerzhaviyuchoyi-stali-pid-6-shampuriv-ml025",
+    "title": "Мангал розбірний низький автоматичний з нержавіючої сталі під 6 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 5340,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML025",
+    "short": "Мангал розбірний низький автоматичний з нержавіючої сталі під 6 шампурів. висота: 44см / ширина: 33см, довжина: 40см / глибина: 17 см, товщина: 3мм.",
+    "images": [
+      "/images/products/ml025-1.jpg",
+      "/images/products/ml025-2.jpg",
+      "/images/products/ml025-3.jpg",
+      "/images/products/ml025-4.jpg",
+      "/images/products/ml025-5.jpg"
+    ],
+    "description": "Мангал розбірний низький автоматичний з нержавіючої сталі під 6 шампурів. висота: 44см / ширина: 33см. довжина: 40см / глибина: 17 см. товщина: 3мм. матеріал: нержавіючо сталь. Вага: 13кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 33см"
+      },
+      {
+        "name": "довжина",
+        "value": "40см / глибина: 17 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "матеріал",
+        "value": "нержавіючо сталь"
+      },
+      {
+        "name": "Вага",
+        "value": "13кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml026",
+    "slug": "manhal-rozbirnyy-nyzkyy-avtomatychnyy-z-nerzhaviyuchoyi-stali-pid-8-shampuriv-ml026",
+    "title": "Мангал розбірний низький автоматичний з нержавіючої сталі під 8 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 6120,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML026",
+    "short": "Мангал розбірний низький автоматичний з нержавіючої сталі під 8 шампурів. висота: 44см / ширина: 33см, довжина: 53см / глибина: 17 см, товщина: 3мм.",
+    "images": [
+      "/images/products/ml026-1.jpg",
+      "/images/products/ml026-2.jpg",
+      "/images/products/ml026-3.jpg",
+      "/images/products/ml026-4.jpg",
+      "/images/products/ml026-5.jpg"
+    ],
+    "description": "Мангал розбірний низький автоматичний з нержавіючої сталі під 8 шампурів. висота: 44см / ширина: 33см. довжина: 53см / глибина: 17 см. товщина: 3мм. матеріал: нержавіючо сталь. Вага: 15кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 33см"
+      },
+      {
+        "name": "довжина",
+        "value": "53см / глибина: 17 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "матеріал",
+        "value": "нержавіючо сталь"
+      },
+      {
+        "name": "Вага",
+        "value": "15кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml027",
+    "slug": "manhal-rozbirnyy-nyzkyy-avtomatychnyy-z-nerzhaviyuchoyi-stali-pid-10-shampuriv-ml027",
+    "title": "Мангал розбірний низький автоматичний з нержавіючої сталі під 10 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 7080,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML027",
+    "short": "Мангал розбірний низький автоматичний з нержавіючої сталі під 10 шампурів. висота: 44см / ширина: 33см, довжина: 63см / глибина: 17 см, товщина: 3мм.",
+    "images": [
+      "/images/products/ml027-1.jpg",
+      "/images/products/ml027-2.jpg",
+      "/images/products/ml027-3.jpg",
+      "/images/products/ml027-4.jpg",
+      "/images/products/ml027-5.jpg"
+    ],
+    "description": "Мангал розбірний низький автоматичний з нержавіючої сталі під 10 шампурів. висота: 44см / ширина: 33см. довжина: 63см / глибина: 17 см. товщина: 3мм. матеріал: нержавіючо сталь. Вага: 17кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 33см"
+      },
+      {
+        "name": "довжина",
+        "value": "63см / глибина: 17 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "матеріал",
+        "value": "нержавіючо сталь"
+      },
+      {
+        "name": "Вага",
+        "value": "17кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml028",
+    "slug": "manhal-rozbirnyy-nyzkyy-avtomatychnyy-z-nerzhaviyuchoyi-stali-pid-12-shampuriv-ml028",
+    "title": "Мангал розбірний низький автоматичний з нержавіючої сталі під 12 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 7680,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML028",
+    "short": "Мангал розбірний низький автоматичний з нержавіючої сталі під 12 шампурів. висота: 44см / ширина: 33см, довжина: 75см / глибина: 17 см, товщина: 3мм.",
+    "images": [
+      "/images/products/ml028-1.jpg",
+      "/images/products/ml028-2.jpg",
+      "/images/products/ml028-3.jpg",
+      "/images/products/ml028-4.jpg",
+      "/images/products/ml028-5.jpg"
+    ],
+    "description": "Мангал розбірний низький автоматичний з нержавіючої сталі під 12 шампурів. висота: 44см / ширина: 33см. довжина: 75см / глибина: 17 см. товщина: 3мм. матеріал: нержавіючо сталь. Вага: 19кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 33см"
+      },
+      {
+        "name": "довжина",
+        "value": "75см / глибина: 17 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "матеріал",
+        "value": "нержавіючо сталь"
+      },
+      {
+        "name": "Вага",
+        "value": "19кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml029",
+    "slug": "manhal-rozbirnyy-vysokyy-avtomatychnyy-pid-8-shampuriv-z-nyzhnoyu-polytseyu-ml029",
+    "title": "Мангал розбірний високий автоматичний під 8 шампурів з нижньою полицею",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 6020,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML029",
+    "short": "Мангал розбірний високий автоматичний під 8 шампурів з нижньою полицею. працює від павербанку, довжина: 54 см, ширина 35см, висота 80см, товщина 3мм, в комплекті: 1 моторчик.",
+    "images": [
+      "/images/products/ml029-1.jpg",
+      "/images/products/ml029-2.jpg"
+    ],
+    "description": "Мангал розбірний високий автоматичний під 8 шампурів з нижньою полицею. працює від павербанку. довжина: 54 см, ширина 35см, висота 80см, товщина 3мм. в комплекті: 1 моторчик.",
+    "specs": [
+      {
+        "name": "довжина",
+        "value": "54 см, ширина 35см, висота 80см, товщина 3мм"
+      },
+      {
+        "name": "в комплекті",
+        "value": "1 моторчик"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml030",
+    "slug": "manhal-rozbirnyy-vysokyy-avtomatychnyy-pid-10-shampuriv-z-nyzhnoyu-polytseyu-ml030",
+    "title": "Мангал розбірний високий автоматичний під 10 шампурів з нижньою полицею",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 6960,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML030",
+    "short": "Мангал розбірний високий автоматичний під 10 шампурів з нижньою полицею. працює від павербанку, довжина: 65 см, ширина 35см, висота 80см, товщина 3мм, в комплекті: 2 моторчика.",
+    "images": [
+      "/images/products/ml030-1.jpg",
+      "/images/products/ml030-2.jpg",
+      "/images/products/ml030-3.jpg",
+      "/images/products/ml030-4.jpg",
+      "/images/products/ml030-5.jpg"
+    ],
+    "description": "Мангал розбірний високий автоматичний під 10 шампурів з нижньою полицею. працює від павербанку. довжина: 65 см, ширина 35см, висота 80см, товщина 3мм. в комплекті: 2 моторчика.",
+    "specs": [
+      {
+        "name": "довжина",
+        "value": "65 см, ширина 35см, висота 80см, товщина 3мм"
+      },
+      {
+        "name": "в комплекті",
+        "value": "2 моторчика"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml034",
+    "slug": "manhal-fest-3mm-ml034",
+    "title": "Мангал Фест 3мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 7500,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML034",
+    "short": "Мангал Фест 3мм. решітка гриль + 2 бокові полиці + моторчик в комплекті, ширина: 36см / висота 80см / товщина 3мм / загальна довжина 1,3м (ПОЛИЦІ ПО 25СМ). ДОВЖИНА ЖАРОВНІ 80СМ. ГЛИБИНА 16СМ, під: 8шампурів в автоматичному режимі + 4 шампурі стандартних.",
+    "images": [
+      "/images/products/ml034-1.jpg",
+      "/images/products/ml034-2.jpg",
+      "/images/products/ml034-3.jpg"
+    ],
+    "description": "Мангал Фест 3мм. решітка гриль + 2 бокові полиці + моторчик в комплекті. ширина: 36см / висота 80см / товщина 3мм / загальна довжина 1,3м (ПОЛИЦІ ПО 25СМ). ДОВЖИНА ЖАРОВНІ 80СМ. ГЛИБИНА 16СМ. під: 8шампурів в автоматичному режимі + 4 шампурі стандартних.",
+    "specs": [
+      {
+        "name": "ширина",
+        "value": "36см / висота 80см / товщина 3мм / загальна довжина 1,3м (ПОЛИЦІ ПО 25СМ). ДОВЖИНА ЖАРОВНІ 80СМ. ГЛИБИНА 16СМ"
+      },
+      {
+        "name": "під",
+        "value": "8шампурів в автоматичному режимі + 4 шампурі стандартних"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml035",
+    "slug": "manhal-fest-4mm-ml035",
+    "title": "Мангал Фест 4мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 9400,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML035",
+    "short": "Мангал Фест 4мм. решітка гриль + 2 бокові полиці + моторчик в комплекті, ширина: 36см / висота 80см / товщина 4мм / загальна довжина 1,3м, під: 8шампурів в автоматичному режимі + 4 шампурі стандартних.",
+    "images": [
+      "/images/products/ml035-1.jpg",
+      "/images/products/ml035-2.jpg",
+      "/images/products/ml035-3.jpg",
+      "/images/products/ml035-4.jpg",
+      "/images/products/ml035-5.jpg"
+    ],
+    "description": "Мангал Фест 4мм. решітка гриль + 2 бокові полиці + моторчик в комплекті. ширина: 36см / висота 80см / товщина 4мм / загальна довжина 1,3м. під: 8шампурів в автоматичному режимі + 4 шампурі стандартних.",
+    "specs": [
+      {
+        "name": "ширина",
+        "value": "36см / висота 80см / товщина 4мм / загальна довжина 1,3м"
+      },
+      {
+        "name": "під",
+        "value": "8шампурів в автоматичному режимі + 4 шампурі стандартних"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml036",
+    "slug": "manhal-fest-z-nerzhaviyuchoyi-stali-3mm-ml036",
+    "title": "Мангал Фест з нержавіючої сталі 3мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 11000,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML036",
+    "short": "Мангал Фест з нержавіючої сталі 3мм. решітка гриль + 2 бокові полиці + моторчик в комплекті, ширина: 36см / висота 80см / товщина 3мм / загальна довжина 1,3м (ПОЛИЦІ ПО 25СМ). ДОВЖИНА ЖАРОВНІ 80СМ. ГЛИБИНА 16СМ, під: 8шампурів в автоматичному режимі + 4 шампурі стандартних.",
+    "images": [
+      "/images/products/ml036-1.jpg",
+      "/images/products/ml036-2.jpg",
+      "/images/products/ml036-3.jpg",
+      "/images/products/ml036-4.jpg",
+      "/images/products/ml036-5.jpg"
+    ],
+    "description": "Мангал Фест з нержавіючої сталі 3мм. решітка гриль + 2 бокові полиці + моторчик в комплекті. ширина: 36см / висота 80см / товщина 3мм / загальна довжина 1,3м (ПОЛИЦІ ПО 25СМ). ДОВЖИНА ЖАРОВНІ 80СМ. ГЛИБИНА 16СМ. під: 8шампурів в автоматичному режимі + 4 шампурі стандартних.",
+    "specs": [
+      {
+        "name": "ширина",
+        "value": "36см / висота 80см / товщина 3мм / загальна довжина 1,3м (ПОЛИЦІ ПО 25СМ). ДОВЖИНА ЖАРОВНІ 80СМ. ГЛИБИНА 16СМ"
+      },
+      {
+        "name": "під",
+        "value": "8шампурів в автоматичному режимі + 4 шампурі стандартних"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml038",
+    "slug": "manhal-rozbirnyy-nyzkyy-standart-na-8sh-ne-farbovanyy-ml038",
+    "title": "Мангал розбірний низький \"Стандарт\" на 8Ш НЕ ФАРБОВАНИЙ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 1970,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML038",
+    "short": "Мангал розбірний низький \"Стандарт\" на 8Ш НЕ ФАРБОВАНИЙ. висота: 44см / ширина: 30см, довжина: 51см / глибина: 15 см, товщина: 3мм.",
+    "images": [
+      "/images/products/ml038-1.jpg",
+      "/images/products/ml038-2.jpg",
+      "/images/products/ml038-3.jpg"
+    ],
+    "description": "Мангал розбірний низький \"Стандарт\" на 8Ш НЕ ФАРБОВАНИЙ. висота: 44см / ширина: 30см. довжина: 51см / глибина: 15 см. товщина: 3мм. Вага: 13 кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 30см"
+      },
+      {
+        "name": "довжина",
+        "value": "51см / глибина: 15 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "Вага",
+        "value": "13 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml039",
+    "slug": "manhal-rozbirnyy-nyzkyy-standart-na-10sh-ne-farbovanyy-ml039",
+    "title": "Мангал розбірний низький \"Стандарт\" на 10Ш НЕ ФАРБОВАНИЙ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2180,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML039",
+    "short": "Мангал розбірний низький \"Стандарт\" на 10Ш НЕ ФАРБОВАНИЙ. висота: 44см / ширина: 30см, довжина: 63см / глибина: 15 см, товщина: 3мм.",
+    "images": [
+      "/images/products/ml039-1.jpg",
+      "/images/products/ml039-2.jpg",
+      "/images/products/ml039-3.jpg",
+      "/images/products/ml039-4.jpg",
+      "/images/products/ml039-5.jpg"
+    ],
+    "description": "Мангал розбірний низький \"Стандарт\" на 10Ш НЕ ФАРБОВАНИЙ. висота: 44см / ширина: 30см. довжина: 63см / глибина: 15 см. товщина: 3мм. Вага: 14,5 кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 30см"
+      },
+      {
+        "name": "довжина",
+        "value": "63см / глибина: 15 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "Вага",
+        "value": "14,5 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml040",
+    "slug": "manhal-rozbirnyy-nyzkyy-standart-na-12sh-ne-farbovanyy-ml040",
+    "title": "Мангал розбірний низький \"Стандарт\" на 12Ш НЕ ФАРБОВАНИЙ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2390,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML040",
+    "short": "Мангал розбірний низький \"Стандарт\" на 12Ш НЕ ФАРБОВАНИЙ. висота: 44см / ширина: 30см, довжина: 75см / глибина: 15 см, товщина: 3мм.",
+    "images": [
+      "/images/products/ml040-1.jpg",
+      "/images/products/ml040-2.jpg",
+      "/images/products/ml040-3.jpg",
+      "/images/products/ml040-4.jpg",
+      "/images/products/ml040-5.jpg"
+    ],
+    "description": "Мангал розбірний низький \"Стандарт\" на 12Ш НЕ ФАРБОВАНИЙ. висота: 44см / ширина: 30см. довжина: 75см / глибина: 15 см. товщина: 3мм. Вага: 15,5 кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 30см"
+      },
+      {
+        "name": "довжина",
+        "value": "75см / глибина: 15 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "Вага",
+        "value": "15,5 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml041",
+    "slug": "manhal-rozbirnyy-nyzkyy-standart-na-6-shampuriv-farbovanyy-ml041",
+    "title": "Мангал розбірний низький \"Стандарт\" на 6 шампурів ФАРБОВАНИЙ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 1950,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML041",
+    "short": "Мангал розбірний низький \"Стандарт\" на 6 шампурів ФАРБОВАНИЙ. чорна вогнетривка фарба +800°С, висота: 44см / ширина: 30см, довжина: 40см / глибина: 15 см.",
+    "images": [
+      "/images/products/ml041-1.jpg",
+      "/images/products/ml041-2.jpg",
+      "/images/products/ml041-3.jpg",
+      "/images/products/ml041-4.jpg",
+      "/images/products/ml041-5.jpg"
+    ],
+    "description": "Мангал розбірний низький \"Стандарт\" на 6 шампурів ФАРБОВАНИЙ. чорна вогнетривка фарба +800°С. висота: 44см / ширина: 30см. довжина: 40см / глибина: 15 см. товщина: 3мм. Вага: 11,5 кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 30см"
+      },
+      {
+        "name": "довжина",
+        "value": "40см / глибина: 15 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "Вага",
+        "value": "11,5 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml042",
+    "slug": "manhal-rozbirnyy-nyzkyy-standart-na-8-shampuriv-farbovanyy-ml042",
+    "title": "Мангал розбірний низький \"Стандарт\" на 8 шампурів ФАРБОВАНИЙ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2200,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML042",
+    "short": "Мангал розбірний низький \"Стандарт\" на 8 шампурів ФАРБОВАНИЙ. чорна вогнетривка фарба +800°С, висота: 44см / ширина: 30см, довжина: 51см / глибина: 15 см.",
+    "images": [
+      "/images/products/ml042-1.jpg",
+      "/images/products/ml042-2.jpg",
+      "/images/products/ml042-3.jpg",
+      "/images/products/ml042-4.jpg",
+      "/images/products/ml042-5.jpg"
+    ],
+    "description": "Мангал розбірний низький \"Стандарт\" на 8 шампурів ФАРБОВАНИЙ. чорна вогнетривка фарба +800°С. висота: 44см / ширина: 30см. довжина: 51см / глибина: 15 см. товщина: 3мм. Вага: 13 кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 30см"
+      },
+      {
+        "name": "довжина",
+        "value": "51см / глибина: 15 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "Вага",
+        "value": "13 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml043",
+    "slug": "manhal-rozbirnyy-nyzkyy-standart-na-10-shampuriv-farbovanyy-ml043",
+    "title": "Мангал розбірний низький \"Стандарт\" на 10 шампурів ФАРБОВАНИЙ",
     "category": "mangaly",
     "subcategory": null,
     "price": 2400,
     "oldPrice": null,
     "recommended": null,
     "featured": false,
-    "model": "501К",
-    "short": "Литий чавунний казан 12 л з кришкою — для плову та страв на вогні.",
+    "model": "ML043",
+    "short": "Мангал розбірний низький \"Стандарт\" на 10 шампурів ФАРБОВАНИЙ. чорна вогнетривка фарба +800°С, висота: 44см / ширина: 30см, довжина: 63см / глибина: 15 см.",
     "images": [
-      "https://images.pexels.com/photos/8250334/pexels-photo-8250334.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "https://images.pexels.com/photos/3619859/pexels-photo-3619859.jpeg?auto=compress&cs=tinysrgb&w=1200"
+      "/images/products/ml043-1.jpg",
+      "/images/products/ml043-2.jpg",
+      "/images/products/ml043-3.jpg",
+      "/images/products/ml043-4.jpg",
+      "/images/products/ml043-5.jpg"
     ],
-    "description": "Класичний литий чавунний казан на 12 літрів з щільною кришкою. Товсті стінки рівномірно прогріваються та довго тримають тепло — плов, узвар та страви на кістках виходять насиченими. Підходить для наших мангалів з підставкою під казан та для стаціонарних конструкцій.",
+    "description": "Мангал розбірний низький \"Стандарт\" на 10 шампурів ФАРБОВАНИЙ. чорна вогнетривка фарба +800°С. висота: 44см / ширина: 30см. довжина: 63см / глибина: 15 см. товщина: 3мм. Вага: 14,5 кг.",
     "specs": [
-      { "name": "Матеріал", "value": "чавун, лиття" },
-      { "name": "Об'єм", "value": "12 л" },
-      { "name": "Діаметр", "value": "36 см" },
-      { "name": "Вага", "value": "9,5 кг" },
-      { "name": "Кришка", "value": "чавун, в комплекті" },
-      { "name": "Гарантія", "value": "1 рік" }
+      {
+        "name": "висота",
+        "value": "44см / ширина: 30см"
+      },
+      {
+        "name": "довжина",
+        "value": "63см / глибина: 15 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "Вага",
+        "value": "14,5 кг"
+      }
     ],
-    "reviewsMeta": { "rating": 4.9, "count": 8 }
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml044",
+    "slug": "manhal-rozbirnyy-nyzkyy-standart-na-12-shampuriv-farbovanyy-ml044",
+    "title": "Мангал розбірний низький \"Стандарт\" на 12 шампурів ФАРБОВАНИЙ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2550,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML044",
+    "short": "Мангал розбірний низький \"Стандарт\" на 12 шампурів ФАРБОВАНИЙ. чорна вогнетривка фарба +800°С, висота: 44см / ширина: 30см, довжина: 75см / глибина: 15 см.",
+    "images": [
+      "/images/products/ml044-1.jpg",
+      "/images/products/ml044-2.jpg",
+      "/images/products/ml044-3.jpg",
+      "/images/products/ml044-4.jpg",
+      "/images/products/ml044-5.jpg"
+    ],
+    "description": "Мангал розбірний низький \"Стандарт\" на 12 шампурів ФАРБОВАНИЙ. чорна вогнетривка фарба +800°С. висота: 44см / ширина: 30см. довжина: 75см / глибина: 15 см. товщина: 3мм. Вага: 15,5 кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 30см"
+      },
+      {
+        "name": "довжина",
+        "value": "75см / глибина: 15 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "Вага",
+        "value": "15,5 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml045",
+    "slug": "manhal-rozbirnyy-standart-na-6-shampuriv-z-nerzhaviyuchoyi-stali-ml045",
+    "title": "Мангал розбірний Стандарт на 6 шампурів з НЕРЖАВІЮЧОЇ СТАЛІ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3720,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML045",
+    "short": "Мангал розбірний Стандарт на 6 шампурів з НЕРЖАВІЮЧОЇ СТАЛІ. висота: 44см / ширина: 30см, довжина: 40см / глибина: 15 см, товщина: 3мм.",
+    "images": [
+      "/images/products/ml045-1.jpg",
+      "/images/products/ml045-2.jpg",
+      "/images/products/ml045-3.jpg",
+      "/images/products/ml045-4.jpg",
+      "/images/products/ml045-5.jpg"
+    ],
+    "description": "Мангал розбірний Стандарт на 6 шампурів з НЕРЖАВІЮЧОЇ СТАЛІ. висота: 44см / ширина: 30см. довжина: 40см / глибина: 15 см. товщина: 3мм. Вага: 11,5 кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 30см"
+      },
+      {
+        "name": "довжина",
+        "value": "40см / глибина: 15 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "Вага",
+        "value": "11,5 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml046",
+    "slug": "manhal-rozbirnyy-standart-na-8-shampuriv-z-nerzhaviyuchoyi-stali-ml046",
+    "title": "Мангал розбірний Стандарт на 8 шампурів з НЕРЖАВІЮЧОЇ СТАЛІ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3960,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML046",
+    "short": "Мангал розбірний Стандарт на 8 шампурів з НЕРЖАВІЮЧОЇ СТАЛІ. висота: 44см / ширина: 30см, довжина: 51см / глибина: 15 см, товщина: 3мм.",
+    "images": [
+      "/images/products/ml046-1.jpg",
+      "/images/products/ml046-2.jpg",
+      "/images/products/ml046-3.jpg",
+      "/images/products/ml046-4.jpg",
+      "/images/products/ml046-5.jpg"
+    ],
+    "description": "Мангал розбірний Стандарт на 8 шампурів з НЕРЖАВІЮЧОЇ СТАЛІ. висота: 44см / ширина: 30см. довжина: 51см / глибина: 15 см. товщина: 3мм. Вага: 13 кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 30см"
+      },
+      {
+        "name": "довжина",
+        "value": "51см / глибина: 15 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "Вага",
+        "value": "13 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml047",
+    "slug": "manhal-rozbirnyy-standart-na-10-shampuriv-z-nerzhaviyuchoyi-stali-ml047",
+    "title": "Мангал розбірний Стандарт на 10 шампурів з НЕРЖАВІЮЧОЇ СТАЛІ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 4320,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML047",
+    "short": "Мангал розбірний Стандарт на 10 шампурів з НЕРЖАВІЮЧОЇ СТАЛІ. висота: 44см / ширина: 30см, довжина: 63см / глибина: 15 см, товщина: 3мм.",
+    "images": [
+      "/images/products/ml047-1.jpg",
+      "/images/products/ml047-2.jpg",
+      "/images/products/ml047-3.jpg",
+      "/images/products/ml047-4.jpg",
+      "/images/products/ml047-5.jpg"
+    ],
+    "description": "Мангал розбірний Стандарт на 10 шампурів з НЕРЖАВІЮЧОЇ СТАЛІ. висота: 44см / ширина: 30см. довжина: 63см / глибина: 15 см. товщина: 3мм. Вага: 14,5 кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 30см"
+      },
+      {
+        "name": "довжина",
+        "value": "63см / глибина: 15 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "Вага",
+        "value": "14,5 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml048",
+    "slug": "manhal-rozbirnyy-standart-na-12-shampuriv-z-nerzhaviyuchoyi-stali-ml048",
+    "title": "Мангал розбірний Стандарт на 12 шампурів з НЕРЖАВІЮЧОЇ СТАЛІ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 4800,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML048",
+    "short": "Мангал розбірний Стандарт на 12 шампурів з НЕРЖАВІЮЧОЇ СТАЛІ. висота: 44см / ширина: 30см, довжина: 75см / глибина: 15 см, товщина: 3мм.",
+    "images": [
+      "/images/products/ml048-1.jpg",
+      "/images/products/ml048-2.jpg",
+      "/images/products/ml048-3.jpg",
+      "/images/products/ml048-4.jpg",
+      "/images/products/ml048-5.jpg"
+    ],
+    "description": "Мангал розбірний Стандарт на 12 шампурів з НЕРЖАВІЮЧОЇ СТАЛІ. висота: 44см / ширина: 30см. довжина: 75см / глибина: 15 см. товщина: 3мм. Вага: 15,5 кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "44см / ширина: 30см"
+      },
+      {
+        "name": "довжина",
+        "value": "75см / глибина: 15 см"
+      },
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "Вага",
+        "value": "15,5 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml049",
+    "slug": "manhal-rozbirnyy-vysokyy-na-6-shampuriv-farbovanyy-ml049",
+    "title": "мангал розбірний ВИСОКИЙ на 6 шампурів фарбований",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2550,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML049",
+    "short": "мангал розбірний ВИСОКИЙ на 6 шампурів фарбований. чорна вогнетривка фарба +800°С, висота: 70см / ширина: 32см довжина: 40см / глибина: 15 см товщина: 3мм.",
+    "images": [
+      "/images/products/ml049-1.jpg",
+      "/images/products/ml049-2.jpg",
+      "/images/products/ml049-3.jpg"
+    ],
+    "description": "мангал розбірний ВИСОКИЙ на 6 шампурів фарбований. чорна вогнетривка фарба +800°С. висота: 70см / ширина: 32см довжина: 40см / глибина: 15 см товщина: 3мм.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "70см / ширина: 32см довжина: 40см / глибина: 15 см товщина: 3мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml050",
+    "slug": "manhal-rozbirnyy-vysokyy-na-8-shampuriv-farbovanyy-ml050",
+    "title": "мангал розбірний ВИСОКИЙ на 8 шампурів фарбований",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2750,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML050",
+    "short": "мангал розбірний ВИСОКИЙ на 8 шампурів фарбований. чорна вогнетривка фарба +800°С, висота: 70см / ширина: 32см довжина: 51см / глибина: 15 см товщина: 3мм.",
+    "images": [
+      "/images/products/ml050-1.jpg",
+      "/images/products/ml050-2.jpg",
+      "/images/products/ml050-3.jpg",
+      "/images/products/ml050-4.jpg",
+      "/images/products/ml050-5.jpg"
+    ],
+    "description": "мангал розбірний ВИСОКИЙ на 8 шампурів фарбований. чорна вогнетривка фарба +800°С. висота: 70см / ширина: 32см довжина: 51см / глибина: 15 см товщина: 3мм.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "70см / ширина: 32см довжина: 51см / глибина: 15 см товщина: 3мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml051",
+    "slug": "manhal-rozbirnyy-vysokyy-na-10-shampuriv-farbovanyy-ml051",
+    "title": "мангал розбірний ВИСОКИЙ на 10 шампурів фарбований",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3000,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML051",
+    "short": "мангал розбірний ВИСОКИЙ на 10 шампурів фарбований. чорна вогнетривка фарба +800°С, висота: 70см / ширина: 32см довжина: 63см / глибина: 15 см товщина: 3мм.",
+    "images": [
+      "/images/products/ml051-1.jpg",
+      "/images/products/ml051-2.jpg",
+      "/images/products/ml051-3.jpg",
+      "/images/products/ml051-4.jpg",
+      "/images/products/ml051-5.jpg"
+    ],
+    "description": "мангал розбірний ВИСОКИЙ на 10 шампурів фарбований. чорна вогнетривка фарба +800°С. висота: 70см / ширина: 32см довжина: 63см / глибина: 15 см товщина: 3мм.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "70см / ширина: 32см довжина: 63см / глибина: 15 см товщина: 3мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml052",
+    "slug": "manhal-rozbirnyy-vysokyy-na-12-shampuriv-farbovanyy-ml052",
+    "title": "мангал розбірний ВИСОКИЙ на 12 шампурів фарбований",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3250,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML052",
+    "short": "мангал розбірний ВИСОКИЙ на 12 шампурів фарбований. чорна вогнетривка фарба +800°С, висота: 70см / ширина: 32см довжина: 75см / глибина: 15 см товщина: 3мм.",
+    "images": [
+      "/images/products/ml052-1.jpg",
+      "/images/products/ml052-2.jpg",
+      "/images/products/ml052-3.jpg",
+      "/images/products/ml052-4.jpg",
+      "/images/products/ml052-5.jpg"
+    ],
+    "description": "мангал розбірний ВИСОКИЙ на 12 шампурів фарбований. чорна вогнетривка фарба +800°С. висота: 70см / ширина: 32см довжина: 75см / глибина: 15 см товщина: 3мм.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "70см / ширина: 32см довжина: 75см / глибина: 15 см товщина: 3мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml054",
+    "slug": "manhal-rozbirnyy-vysokyy-na-10-shampuriv-z-nyzhnoyu-polytseyu-ml054",
+    "title": "Мангал розбірний ВИСОКИЙ на 10 шампурів З НИЖНЬОЮ ПОЛИЦЕЮ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3800,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML054",
+    "short": "Мангал розбірний ВИСОКИЙ на 10 шампурів З НИЖНЬОЮ ПОЛИЦЕЮ. чорна вогнетривка фарба +800°С, висота: 70см / ширина: 32см довжина: 63см / глибина: 15 см товщина: 3мм.",
+    "images": [
+      "/images/products/ml054-1.jpg",
+      "/images/products/ml054-2.jpg",
+      "/images/products/ml054-3.jpg",
+      "/images/products/ml054-4.jpg",
+      "/images/products/ml054-5.jpg"
+    ],
+    "description": "Мангал розбірний ВИСОКИЙ на 10 шампурів З НИЖНЬОЮ ПОЛИЦЕЮ. чорна вогнетривка фарба +800°С. висота: 70см / ширина: 32см довжина: 63см / глибина: 15 см товщина: 3мм.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "70см / ширина: 32см довжина: 63см / глибина: 15 см товщина: 3мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml057",
+    "slug": "manhal-rozbirnyy-praym-3mm-na-10-shampuriv-ml057",
+    "title": "Мангал розбірний Прайм 3мм на 10 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 4600,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML057",
+    "short": "Мангал розбірний Прайм 3мм на 10 шампурів. висота: 85см / ширина: 35см / довжина: 61см / товщина 3мм / глибина 15см / в комплекті: 2 з'ємні полиці, ВАГА: 25кг.",
+    "images": [
+      "/images/products/ml057-1.jpg",
+      "/images/products/ml057-2.jpg",
+      "/images/products/ml057-3.jpg",
+      "/images/products/ml057-4.jpg",
+      "/images/products/ml057-5.jpg"
+    ],
+    "description": "Мангал розбірний Прайм 3мм на 10 шампурів. висота: 85см / ширина: 35см / довжина: 61см / товщина 3мм / глибина 15см / в комплекті: 2 з'ємні полиці. ВАГА: 25кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "85см / ширина: 35см / довжина: 61см / товщина 3мм / глибина 15см / в комплекті: 2 з'ємні полиці"
+      },
+      {
+        "name": "ВАГА",
+        "value": "25кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml062",
+    "slug": "manhal-rozbirnyy-praym-4mm-na-10-shampuriv-ml062",
+    "title": "Мангал розбірний Прайм 4мм на 10 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 6000,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML062",
+    "short": "Мангал розбірний Прайм 4мм на 10 шампурів. ВАГА кг, висота: 85см / ширина: 35см / довжина: 61см / товщина 3мм / глибина 15см / в комплекті: 2 з'ємні полиці.",
+    "images": [
+      "/images/products/ml062-1.jpg",
+      "/images/products/ml062-2.jpg",
+      "/images/products/ml062-3.jpg",
+      "/images/products/ml062-4.jpg",
+      "/images/products/ml062-5.jpg"
+    ],
+    "description": "Мангал розбірний Прайм 4мм на 10 шампурів. ВАГА кг. висота: 85см / ширина: 35см / довжина: 61см / товщина 3мм / глибина 15см / в комплекті: 2 з'ємні полиці.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "85см / ширина: 35см / довжина: 61см / товщина 3мм / глибина 15см / в комплекті: 2 з'ємні полиці"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml075",
+    "slug": "manhal-valiza-premium-na-12-shampuriv-z-nerzhaviyuchoyi-stali-ml075",
+    "title": "Мангал Валіза ПРЕМІУМ на 12 шампурів з нержавіючої сталі",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 5400,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML075",
+    "short": "Мангал Валіза ПРЕМІУМ на 12 шампурів з нержавіючої сталі. товщина: 3мм, в комплекті: 12 шампурів з дерев'яною ручкою (поміщаються всередину на підставці), розміри в складеному стані: 70 на 30; в розібраному 70 на 34, висота 80 см.",
+    "images": [
+      "/images/products/ml075-1.jpg",
+      "/images/products/ml075-2.jpg",
+      "/images/products/ml075-3.jpg",
+      "/images/products/ml075-4.jpg",
+      "/images/products/ml075-5.jpg"
+    ],
+    "description": "Мангал Валіза ПРЕМІУМ на 12 шампурів з нержавіючої сталі. товщина: 3мм. в комплекті: 12 шампурів з дерев'яною ручкою (поміщаються всередину на підставці). розміри в складеному стані: 70 на 30; в розібраному 70 на 34, висота 80 см.",
+    "specs": [
+      {
+        "name": "товщина",
+        "value": "3мм"
+      },
+      {
+        "name": "в комплекті",
+        "value": "12 шампурів з дерев'яною ручкою (поміщаються всередину на підставці)"
+      },
+      {
+        "name": "розміри в складеному стані",
+        "value": "70 на 30; в розібраному 70 на 34, висота 80 см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml076",
+    "slug": "manhal-valiza-3mm-z-nerzhaviyuchoyi-stali-na-6-shampuriv-ml076",
+    "title": "Мангал валіза 3мм з нержавіючої сталі на 6 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3100,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML076",
+    "short": "Мангал валіза 3мм з нержавіючої сталі на 6 шампурів. ширина: 34см; довжина: 38см;, висота: 53см; глибина 14см;, вага: 8,8кг.",
+    "images": [
+      "/images/products/ml076-1.jpg",
+      "/images/products/ml076-2.jpg",
+      "/images/products/ml076-3.jpg",
+      "/images/products/ml076-4.jpg",
+      "/images/products/ml076-5.jpg"
+    ],
+    "description": "Мангал валіза 3мм з нержавіючої сталі на 6 шампурів. ширина: 34см; довжина: 38см;. висота: 53см; глибина 14см;. вага: 8,8кг.",
+    "specs": [
+      {
+        "name": "ширина",
+        "value": "34см; довжина: 38см;"
+      },
+      {
+        "name": "висота",
+        "value": "53см; глибина 14см;"
+      },
+      {
+        "name": "вага",
+        "value": "8,8кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml080",
+    "slug": "manhal-valiza-na-6-shampuriv-2mm-ml080",
+    "title": "Мангал валіза на 6 шампурів, 2мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 770,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML080",
+    "short": "Мангал валіза на 6 шампурів, 2мм. ширина: 34см;, довжина: 38см;, висота: 53см;.",
+    "images": [
+      "/images/products/ml080-1.jpg",
+      "/images/products/ml080-2.jpg",
+      "/images/products/ml080-3.jpg",
+      "/images/products/ml080-4.jpg",
+      "/images/products/ml080-5.jpg"
+    ],
+    "description": "Мангал валіза на 6 шампурів, 2мм. ширина: 34см;. довжина: 38см;. висота: 53см;. глибина: 14см;. вага: 6,1кг.",
+    "specs": [
+      {
+        "name": "ширина",
+        "value": "34см;"
+      },
+      {
+        "name": "довжина",
+        "value": "38см;"
+      },
+      {
+        "name": "висота",
+        "value": "53см;"
+      },
+      {
+        "name": "глибина",
+        "value": "14см;"
+      },
+      {
+        "name": "вага",
+        "value": "6,1кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml081",
+    "slug": "manhal-valiza-na-8-shampuriv-2mm-ml081",
+    "title": "Мангал валіза на 8 шампурів, 2мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 800,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML081",
+    "short": "Мангал валіза на 8 шампурів, 2мм. ширина: 34см;, довжина: 49см;, висота: 64см;.",
+    "images": [
+      "/images/products/ml081-1.jpg",
+      "/images/products/ml081-2.jpg",
+      "/images/products/ml081-3.jpg",
+      "/images/products/ml081-4.jpg",
+      "/images/products/ml081-5.jpg"
+    ],
+    "description": "Мангал валіза на 8 шампурів, 2мм. ширина: 34см;. довжина: 49см;. висота: 64см;. глибина: 14см;. вага: 7,4 кг.",
+    "specs": [
+      {
+        "name": "ширина",
+        "value": "34см;"
+      },
+      {
+        "name": "довжина",
+        "value": "49см;"
+      },
+      {
+        "name": "висота",
+        "value": "64см;"
+      },
+      {
+        "name": "глибина",
+        "value": "14см;"
+      },
+      {
+        "name": "вага",
+        "value": "7,4 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml082",
+    "slug": "manhal-valiza-na-10-shampuriv-2mm-ml082",
+    "title": "Мангал валіза на 10 шампурів, 2мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 830,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML082",
+    "short": "Мангал валіза на 10 шампурів, 2мм. ширина: 34см;, довжина: 60см;, висота: 70см;.",
+    "images": [
+      "/images/products/ml082-1.jpg",
+      "/images/products/ml082-2.jpg",
+      "/images/products/ml082-3.jpg",
+      "/images/products/ml082-4.jpg",
+      "/images/products/ml082-5.jpg"
+    ],
+    "description": "Мангал валіза на 10 шампурів, 2мм. ширина: 34см;. довжина: 60см;. висота: 70см;. глибина: 14см;. Вага: 8,8кг.",
+    "specs": [
+      {
+        "name": "ширина",
+        "value": "34см;"
+      },
+      {
+        "name": "довжина",
+        "value": "60см;"
+      },
+      {
+        "name": "висота",
+        "value": "70см;"
+      },
+      {
+        "name": "глибина",
+        "value": "14см;"
+      },
+      {
+        "name": "Вага",
+        "value": "8,8кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml083",
+    "slug": "manhal-valiza-na-12-shampuriv-2mm-ml083",
+    "title": "Мангал валіза на 12 шампурів, 2мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 850,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML083",
+    "short": "Мангал валіза на 12 шампурів, 2мм. ширина: 34см;, довжина: 70см;, висота: 70см;.",
+    "images": [
+      "/images/products/ml083-1.jpg",
+      "/images/products/ml083-2.jpg",
+      "/images/products/ml083-3.jpg",
+      "/images/products/ml083-4.jpg",
+      "/images/products/ml083-5.jpg"
+    ],
+    "description": "Мангал валіза на 12 шампурів, 2мм. ширина: 34см;. довжина: 70см;. висота: 70см;. глибина: 14см;. Вага: 9,8 кг.",
+    "specs": [
+      {
+        "name": "ширина",
+        "value": "34см;"
+      },
+      {
+        "name": "довжина",
+        "value": "70см;"
+      },
+      {
+        "name": "висота",
+        "value": "70см;"
+      },
+      {
+        "name": "глибина",
+        "value": "14см;"
+      },
+      {
+        "name": "Вага",
+        "value": "9,8 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml084",
+    "slug": "manhal-valiza-na-6-shampuriv-3mm-ml084",
+    "title": "Мангал валіза на 6 шампурів, 3мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 1000,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML084",
+    "short": "Мангал валіза на 6 шампурів, 3мм. ширина: 34см;, довжина: 40см;, висота: 53см;.",
+    "images": [
+      "/images/products/ml084-1.jpg",
+      "/images/products/ml084-2.jpg",
+      "/images/products/ml084-3.jpg",
+      "/images/products/ml084-4.jpg",
+      "/images/products/ml084-5.jpg"
+    ],
+    "description": "Мангал валіза на 6 шампурів, 3мм. ширина: 34см;. довжина: 40см;. висота: 53см;. глибина: 14см;. Вага: 8,8кг.",
+    "specs": [
+      {
+        "name": "ширина",
+        "value": "34см;"
+      },
+      {
+        "name": "довжина",
+        "value": "40см;"
+      },
+      {
+        "name": "висота",
+        "value": "53см;"
+      },
+      {
+        "name": "глибина",
+        "value": "14см;"
+      },
+      {
+        "name": "Вага",
+        "value": "8,8кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml085",
+    "slug": "manhal-valiza-na-8-shampuriv-3mm-ml085",
+    "title": "Мангал валіза на 8 шампурів, 3мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 1100,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML085",
+    "short": "Мангал валіза на 8 шампурів, 3мм. ширина: 34см;, довжина: 50см;, висота: 64см;.",
+    "images": [
+      "/images/products/ml085-1.jpg",
+      "/images/products/ml085-2.jpg",
+      "/images/products/ml085-3.jpg",
+      "/images/products/ml085-4.jpg",
+      "/images/products/ml085-5.jpg"
+    ],
+    "description": "Мангал валіза на 8 шампурів, 3мм. ширина: 34см;. довжина: 50см;. висота: 64см;. глибина: 14см;. Вага: 10,8 кг.",
+    "specs": [
+      {
+        "name": "ширина",
+        "value": "34см;"
+      },
+      {
+        "name": "довжина",
+        "value": "50см;"
+      },
+      {
+        "name": "висота",
+        "value": "64см;"
+      },
+      {
+        "name": "глибина",
+        "value": "14см;"
+      },
+      {
+        "name": "Вага",
+        "value": "10,8 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml086",
+    "slug": "manhal-valiza-na-10-shampuriv-3mm-ml086",
+    "title": "Мангал валіза на 10 шампурів, 3мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 1200,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML086",
+    "short": "Мангал валіза на 10 шампурів, 3мм. ширина: 34см;, довжина: 60см;, висота: 70см;.",
+    "images": [
+      "/images/products/ml086-1.jpg",
+      "/images/products/ml086-2.jpg",
+      "/images/products/ml086-3.jpg",
+      "/images/products/ml086-4.jpg",
+      "/images/products/ml086-5.jpg"
+    ],
+    "description": "Мангал валіза на 10 шампурів, 3мм. ширина: 34см;. довжина: 60см;. висота: 70см;. глибина: 14см;. Вага: 12,7 кг.",
+    "specs": [
+      {
+        "name": "ширина",
+        "value": "34см;"
+      },
+      {
+        "name": "довжина",
+        "value": "60см;"
+      },
+      {
+        "name": "висота",
+        "value": "70см;"
+      },
+      {
+        "name": "глибина",
+        "value": "14см;"
+      },
+      {
+        "name": "Вага",
+        "value": "12,7 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml087",
+    "slug": "manhal-valiza-na-12-shampuriv-3mm-ml087",
+    "title": "Мангал валіза на 12 шампурів, 3мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 1300,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML087",
+    "short": "Мангал валіза на 12 шампурів, 3мм. ширина: 34см;, довжина: 71см;, висота: 70см;.",
+    "images": [
+      "/images/products/ml087-1.jpg",
+      "/images/products/ml087-2.jpg",
+      "/images/products/ml087-3.jpg",
+      "/images/products/ml087-4.jpg",
+      "/images/products/ml087-5.jpg"
+    ],
+    "description": "Мангал валіза на 12 шампурів, 3мм. ширина: 34см;. довжина: 71см;. висота: 70см;. глибина: 14см;. Вага: 14,1 кг.",
+    "specs": [
+      {
+        "name": "ширина",
+        "value": "34см;"
+      },
+      {
+        "name": "довжина",
+        "value": "71см;"
+      },
+      {
+        "name": "висота",
+        "value": "70см;"
+      },
+      {
+        "name": "глибина",
+        "value": "14см;"
+      },
+      {
+        "name": "Вага",
+        "value": "14,1 кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml088",
+    "slug": "manhal-bastion-z-reshitkoyu-hryl-z-rehulyuvannyam-vysoty-ml088",
+    "title": "Мангал Бастіон з решіткою гриль (з регулюванням висоти)",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 9200,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML088",
+    "short": "Мангал Бастіон з решіткою гриль (з регулюванням висоти). З'ємна решітка гриль з решулюванням висоти на 3 положення  (14-18-22), Товщина металу: 3мм, Ширина: 50см.",
+    "images": [
+      "/images/products/ml088-1.jpg",
+      "/images/products/ml088-2.jpg",
+      "/images/products/ml088-3.jpg",
+      "/images/products/ml088-4.jpg",
+      "/images/products/ml088-5.jpg"
+    ],
+    "description": "Мангал Бастіон з решіткою гриль (з регулюванням висоти). З'ємна решітка гриль з решулюванням висоти на 3 положення  (14-18-22). Товщина металу: 3мм. Ширина: 50см. Висота: 80см. Довжина: 100см. Глибина: 14см.",
+    "specs": [
+      {
+        "name": "Товщина металу",
+        "value": "3мм"
+      },
+      {
+        "name": "Ширина",
+        "value": "50см"
+      },
+      {
+        "name": "Висота",
+        "value": "80см"
+      },
+      {
+        "name": "Довжина",
+        "value": "100см"
+      },
+      {
+        "name": "Глибина",
+        "value": "14см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml089",
+    "slug": "manhal-litak-l-3mm-ml089",
+    "title": "Мангал Літак-L, 3мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 5200,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML089",
+    "short": "Мангал Літак-L, 3мм. + 2 полиці по 30см, висота: 80см, ширина жаровні: 35см.",
+    "images": [
+      "/images/products/ml089-1.jpg",
+      "/images/products/ml089-2.jpg",
+      "/images/products/ml089-3.jpg",
+      "/images/products/ml089-4.jpg",
+      "/images/products/ml089-5.jpg"
+    ],
+    "description": "Мангал Літак-L, 3мм. + 2 полиці по 30см. висота: 80см. ширина жаровні: 35см. довжина: 60см. вага: 32кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "80см"
+      },
+      {
+        "name": "ширина жаровні",
+        "value": "35см"
+      },
+      {
+        "name": "довжина",
+        "value": "60см"
+      },
+      {
+        "name": "вага",
+        "value": "32кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml090",
+    "slug": "manhal-litak-l-4mm-ml090",
+    "title": "Мангал Літак-L, 4мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 6600,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML090",
+    "short": "Мангал Літак-L, 4мм. + 2 полиці по 30см, висота: 80см, ширина жаровні: 35см.",
+    "images": [
+      "/images/products/ml090-1.jpg",
+      "/images/products/ml090-2.jpg",
+      "/images/products/ml090-3.jpg",
+      "/images/products/ml090-4.jpg",
+      "/images/products/ml090-5.jpg"
+    ],
+    "description": "Мангал Літак-L, 4мм. + 2 полиці по 30см. висота: 80см. ширина жаровні: 35см. довжина: 60см. вага: 42кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "80см"
+      },
+      {
+        "name": "ширина жаровні",
+        "value": "35см"
+      },
+      {
+        "name": "довжина",
+        "value": "60см"
+      },
+      {
+        "name": "вага",
+        "value": "42кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml091",
+    "slug": "manhal-litak-xl-3mm-ml091",
+    "title": "Мангал Літак-XL, 3мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 5500,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML091",
+    "short": "Мангал Літак-XL, 3мм. + 2 полиці по 30см, висота: 90см, ширина жаровні: 35см.",
+    "images": [
+      "/images/products/ml091-1.jpg",
+      "/images/products/ml091-2.jpg",
+      "/images/products/ml091-3.jpg",
+      "/images/products/ml091-4.jpg",
+      "/images/products/ml091-5.jpg"
+    ],
+    "description": "Мангал Літак-XL, 3мм. + 2 полиці по 30см. висота: 90см. ширина жаровні: 35см. довжина: 60см. вага: 34кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "90см"
+      },
+      {
+        "name": "ширина жаровні",
+        "value": "35см"
+      },
+      {
+        "name": "довжина",
+        "value": "60см"
+      },
+      {
+        "name": "вага",
+        "value": "34кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml092",
+    "slug": "manhal-litak-xl-4mm-ml092",
+    "title": "Мангал Літак-XL, 4мм",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 6900,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML092",
+    "short": "Мангал Літак-XL, 4мм. + 2 полиці по 30см, висота: 90см, ширина жаровні: 35см.",
+    "images": [
+      "/images/products/ml092-1.jpg",
+      "/images/products/ml092-2.jpg",
+      "/images/products/ml092-3.jpg",
+      "/images/products/ml092-4.jpg",
+      "/images/products/ml092-5.jpg"
+    ],
+    "description": "Мангал Літак-XL, 4мм. + 2 полиці по 30см. висота: 90см. ширина жаровні: 35см. довжина: 60см. вага: 45кг.",
+    "specs": [
+      {
+        "name": "висота",
+        "value": "90см"
+      },
+      {
+        "name": "ширина жаровні",
+        "value": "35см"
+      },
+      {
+        "name": "довжина",
+        "value": "60см"
+      },
+      {
+        "name": "вага",
+        "value": "45кг"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml093",
+    "slug": "manhal-patriot-3mm-na-8-shampuriv-ml093",
+    "title": "Мангал Патріот 3мм на 8 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3500,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML093",
+    "short": "Мангал Патріот 3мм на 8 шампурів. фарбований чорною вогнетривкою фарбою, -        Жаровня;, -        Нижня полиця з ніжками - 1 шт;.",
+    "images": [
+      "/images/products/ml093-1.jpg",
+      "/images/products/ml093-2.jpg",
+      "/images/products/ml093-3.jpg",
+      "/images/products/ml093-4.jpg",
+      "/images/products/ml093-5.jpg"
+    ],
+    "description": "Мангал Патріот 3мм на 8 шампурів. фарбований чорною вогнетривкою фарбою. -        Жаровня;. -        Нижня полиця з ніжками - 1 шт;. -        Бокові стінки - 2 шт;. -        Верхня полиця - 1 шт;. довжина: 62см / ширина 32см; / висота 85см,  / глибина 16см. товщина металу: 3мм. Комплектація: .",
+    "specs": [
+      {
+        "name": "довжина",
+        "value": "62см / ширина 32см; / висота 85см,  / глибина 16см"
+      },
+      {
+        "name": "товщина металу",
+        "value": "3мм"
+      },
+      {
+        "name": "Комплектація",
+        "value": ""
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml094",
+    "slug": "manhal-patriot-3mm-na-10-shampuriv-ml094",
+    "title": "Мангал Патріот 3мм на 10 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3800,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML094",
+    "short": "Мангал Патріот 3мм на 10 шампурів. фарбований чорною вогнетривкою фарбою, -        Жаровня;, -        Нижня полиця з ніжками - 1 шт;.",
+    "images": [
+      "/images/products/ml094-1.jpg",
+      "/images/products/ml094-2.jpg",
+      "/images/products/ml094-3.jpg",
+      "/images/products/ml094-4.jpg",
+      "/images/products/ml094-5.jpg"
+    ],
+    "description": "Мангал Патріот 3мм на 10 шампурів. фарбований чорною вогнетривкою фарбою. -        Жаровня;. -        Нижня полиця з ніжками - 1 шт;. -        Бокові стінки - 2 шт;. -        Верхня полиця - 1 шт;. довжина: 69см / ширина 32см;  / висота 85см,  / глибина 16см. товщина металу: 3мм. Комплектація: .",
+    "specs": [
+      {
+        "name": "довжина",
+        "value": "69см / ширина 32см;  / висота 85см,  / глибина 16см"
+      },
+      {
+        "name": "товщина металу",
+        "value": "3мм"
+      },
+      {
+        "name": "Комплектація",
+        "value": ""
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml095",
+    "slug": "manhal-patriot-3mm-na-12-shampuriv-ml095",
+    "title": "Мангал Патріот 3мм на 12 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 4100,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML095",
+    "short": "Мангал Патріот 3мм на 12 шампурів. фарбований чорною вогнетривкою фарбою, -        Жаровня;, -        Нижня полиця з ніжками - 1 шт;.",
+    "images": [
+      "/images/products/ml095-1.jpg",
+      "/images/products/ml095-2.jpg",
+      "/images/products/ml095-3.jpg",
+      "/images/products/ml095-4.jpg",
+      "/images/products/ml095-5.jpg"
+    ],
+    "description": "Мангал Патріот 3мм на 12 шампурів. фарбований чорною вогнетривкою фарбою. -        Жаровня;. -        Нижня полиця з ніжками - 1 шт;. -        Бокові стінки - 2 шт;. -        Верхня полиця - 1 шт;. довжина: 77см / ширина 32см;  / висота 85см,  / глибина 16см. товщина металу: 3мм. Комплектація: .",
+    "specs": [
+      {
+        "name": "довжина",
+        "value": "77см / ширина 32см;  / висота 85см,  / глибина 16см"
+      },
+      {
+        "name": "товщина металу",
+        "value": "3мм"
+      },
+      {
+        "name": "Комплектація",
+        "value": ""
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml097",
+    "slug": "manhal-patriot-4mm-na-8-shampuriv-ml097",
+    "title": "Мангал Патріот 4мм на 8 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 4000,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML097",
+    "short": "Мангал Патріот 4мм на 8 шампурів. фарбований чорною вогнетривкою фарбою, -        Жаровня;, -        Нижня полиця з ніжками - 1 шт;.",
+    "images": [
+      "/images/products/ml097-1.jpg",
+      "/images/products/ml097-2.jpg",
+      "/images/products/ml097-3.jpg",
+      "/images/products/ml097-4.jpg",
+      "/images/products/ml097-5.jpg"
+    ],
+    "description": "Мангал Патріот 4мм на 8 шампурів. фарбований чорною вогнетривкою фарбою. -        Жаровня;. -        Нижня полиця з ніжками - 1 шт;. -        Бокові стінки - 2 шт;. -        Верхня полиця - 1 шт;. довжина: 62см / ширина 32см; / висота 85см,  / глибина 16см. товщина металу: 4мм. Комплектація: .",
+    "specs": [
+      {
+        "name": "довжина",
+        "value": "62см / ширина 32см; / висота 85см,  / глибина 16см"
+      },
+      {
+        "name": "товщина металу",
+        "value": "4мм"
+      },
+      {
+        "name": "Комплектація",
+        "value": ""
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml098",
+    "slug": "manhal-patriot-4mm-na-10-shampuriv-ml098",
+    "title": "Мангал Патріот 4мм на 10 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 4300,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML098",
+    "short": "Мангал Патріот 4мм на 10 шампурів. фарбований чорною вогнетривкою фарбою, -        Жаровня;, -        Нижня полиця з ніжками - 1 шт;.",
+    "images": [
+      "/images/products/ml098-1.jpg",
+      "/images/products/ml098-2.jpg",
+      "/images/products/ml098-3.jpg",
+      "/images/products/ml098-4.jpg",
+      "/images/products/ml098-5.jpg"
+    ],
+    "description": "Мангал Патріот 4мм на 10 шампурів. фарбований чорною вогнетривкою фарбою. -        Жаровня;. -        Нижня полиця з ніжками - 1 шт;. -        Бокові стінки - 2 шт;. -        Верхня полиця - 1 шт;. довжина: 69см / ширина 32см;  / висота 85см,  / глибина 16см. товщина металу: 4мм. Комплектація: .",
+    "specs": [
+      {
+        "name": "довжина",
+        "value": "69см / ширина 32см;  / висота 85см,  / глибина 16см"
+      },
+      {
+        "name": "товщина металу",
+        "value": "4мм"
+      },
+      {
+        "name": "Комплектація",
+        "value": ""
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml101",
+    "slug": "manhal-patriot-5mm-na-8-shampuriv-ml101",
+    "title": "Мангал Патріот 5мм на 8 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 4500,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML101",
+    "short": "Мангал Патріот 5мм на 8 шампурів. фарбований чорною вогнетривкою фарбою, -        Жаровня;, -        Нижня полиця з ніжками - 1 шт;.",
+    "images": [
+      "/images/products/ml101-1.jpg",
+      "/images/products/ml101-2.jpg",
+      "/images/products/ml101-3.jpg",
+      "/images/products/ml101-4.jpg",
+      "/images/products/ml101-5.jpg"
+    ],
+    "description": "Мангал Патріот 5мм на 8 шампурів. фарбований чорною вогнетривкою фарбою. -        Жаровня;. -        Нижня полиця з ніжками - 1 шт;. -        Бокові стінки - 2 шт;. -        Верхня полиця - 1 шт;. довжина: 62см / ширина 32см; / висота 85см,  / глибина 16см. товщина металу: 5мм. Комплектація: .",
+    "specs": [
+      {
+        "name": "довжина",
+        "value": "62см / ширина 32см; / висота 85см,  / глибина 16см"
+      },
+      {
+        "name": "товщина металу",
+        "value": "5мм"
+      },
+      {
+        "name": "Комплектація",
+        "value": ""
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml102",
+    "slug": "manhal-patriot-5mm-na-10-shampuriv-ml102",
+    "title": "Мангал Патріот 5мм на 10 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 4800,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML102",
+    "short": "Мангал Патріот 5мм на 10 шампурів. фарбований чорною вогнетривкою фарбою, -        Жаровня;, -        Нижня полиця з ніжками - 1 шт;.",
+    "images": [
+      "/images/products/ml102-1.jpg",
+      "/images/products/ml102-2.jpg",
+      "/images/products/ml102-3.jpg",
+      "/images/products/ml102-4.jpg",
+      "/images/products/ml102-5.jpg"
+    ],
+    "description": "Мангал Патріот 5мм на 10 шампурів. фарбований чорною вогнетривкою фарбою. -        Жаровня;. -        Нижня полиця з ніжками - 1 шт;. -        Бокові стінки - 2 шт;. -        Верхня полиця - 1 шт;. довжина: 69см / ширина 32см;  / висота 85см,  / глибина 16см. товщина металу: 5мм. Комплектація: .",
+    "specs": [
+      {
+        "name": "довжина",
+        "value": "69см / ширина 32см;  / висота 85см,  / глибина 16см"
+      },
+      {
+        "name": "товщина металу",
+        "value": "5мм"
+      },
+      {
+        "name": "Комплектація",
+        "value": ""
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml106",
+    "slug": "manhal-sadovyy-avtomatychnyy-3mm-na-12sh-ml106",
+    "title": "Мангал Садовий Автоматичний 3мм на 12Ш",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 9100,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML106",
+    "short": "Мангал Садовий Автоматичний 3мм на 12Ш. В комплекті, зварна жаровня, розбірна підставка, решітка гриль, термометр, 2 моторчика, Товщина металу: 3мм, товщина кришка 2мм, довжина 90см, ширина 32см..",
+    "images": [
+      "/images/products/ml106-1.jpg",
+      "/images/products/ml106-2.jpg",
+      "/images/products/ml106-3.jpg",
+      "/images/products/ml106-4.jpg",
+      "/images/products/ml106-5.jpg"
+    ],
+    "description": "Мангал Садовий Автоматичний 3мм на 12Ш. В комплекті, зварна жаровня, розбірна підставка, решітка гриль, термометр, 2 моторчика. Товщина металу: 3мм, товщина кришка 2мм, довжина 90см, ширина 32см..",
+    "specs": [
+      {
+        "name": "Товщина металу",
+        "value": "3мм, товщина кришка 2мм, довжина 90см, ширина 32см."
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml119",
+    "slug": "manhal-tryzub-3mm-na-12-shampuriv-ml119",
+    "title": "Мангал \"ТРИЗУБ\" 3мм на 12 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 7500,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML119",
+    "short": "Мангал \"ТРИЗУБ\" 3мм на 12 шампурів. В комплектіз двома полицями та підставкою для дров. Каркас розбірний., Жаровня зварна: 76x32x16 мм* 3мм, Загальна довжина з полицями: 138 см.",
+    "images": [
+      "/images/products/ml119-1.jpg",
+      "/images/products/ml119-2.jpg",
+      "/images/products/ml119-3.jpg",
+      "/images/products/ml119-4.jpg",
+      "/images/products/ml119-5.jpg"
+    ],
+    "description": "Мангал \"ТРИЗУБ\" 3мм на 12 шампурів. В комплектіз двома полицями та підставкою для дров. Каркас розбірний.. Жаровня зварна: 76x32x16 мм* 3мм. Загальна довжина з полицями: 138 см. Висота: 76 см. Загальна з жаровнею: 89 см. Ширина загальна: 36см.",
+    "specs": [
+      {
+        "name": "Жаровня зварна",
+        "value": "76x32x16 мм* 3мм"
+      },
+      {
+        "name": "Загальна довжина з полицями",
+        "value": "138 см"
+      },
+      {
+        "name": "Висота",
+        "value": "76 см"
+      },
+      {
+        "name": "Загальна з жаровнею",
+        "value": "89 см"
+      },
+      {
+        "name": "Ширина загальна",
+        "value": "36см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml120",
+    "slug": "manhal-tryzub-4mm-na-12-shampuriv-ml120",
+    "title": "Мангал \"ТРИЗУБ\" 4мм на 12 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 8200,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML120",
+    "short": "Мангал \"ТРИЗУБ\" 4мм на 12 шампурів. В комплектіз двома полицями та підставкою для дров. Каркас розбірний., Жаровня зварна: 76x32x16 мм *4мм, Загальна довжина з полицями: 138 см.",
+    "images": [
+      "/images/products/ml120-1.jpg",
+      "/images/products/ml120-2.jpg",
+      "/images/products/ml120-3.jpg",
+      "/images/products/ml120-4.jpg",
+      "/images/products/ml120-5.jpg"
+    ],
+    "description": "Мангал \"ТРИЗУБ\" 4мм на 12 шампурів. В комплектіз двома полицями та підставкою для дров. Каркас розбірний.. Жаровня зварна: 76x32x16 мм *4мм. Загальна довжина з полицями: 138 см. Висота: 76 см. Загальна з жаровнею: 89 см. Ширина загальна: 36см.",
+    "specs": [
+      {
+        "name": "Жаровня зварна",
+        "value": "76x32x16 мм *4мм"
+      },
+      {
+        "name": "Загальна довжина з полицями",
+        "value": "138 см"
+      },
+      {
+        "name": "Висота",
+        "value": "76 см"
+      },
+      {
+        "name": "Загальна з жаровнею",
+        "value": "89 см"
+      },
+      {
+        "name": "Ширина загальна",
+        "value": "36см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml121",
+    "slug": "manhal-pich-barbekyu-z-kryshkoyu-ml121",
+    "title": "Мангал-піч Барбекю з кришкою",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 10600,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML121",
+    "short": "Мангал-піч Барбекю з кришкою. Каркас розбірний з профільної трубки 20 на 20 мм, Загальна довжина з поличкою 1350 мм,, В комплекті бокова полиця + 1 м димар (з'ємний) + решітка гриль + термометр.",
+    "images": [
+      "/images/products/ml121-1.jpg",
+      "/images/products/ml121-2.jpg",
+      "/images/products/ml121-3.jpg",
+      "/images/products/ml121-4.jpg",
+      "/images/products/ml121-5.jpg"
+    ],
+    "description": "Мангал-піч Барбекю з кришкою. Каркас розбірний з профільної трубки 20 на 20 мм. Загальна довжина з поличкою 1350 мм,. В комплекті бокова полиця + 1 м димар (з'ємний) + решітка гриль + термометр. Товщина мангалу-жаровні з ребрами жорсткості: 4 мм. Ширина жаровні: 370 мм, довжина жаровні 600мм.",
+    "specs": [
+      {
+        "name": "Товщина мангалу-жаровні з ребрами жорсткості",
+        "value": "4 мм"
+      },
+      {
+        "name": "Ширина жаровні",
+        "value": "370 мм, довжина жаровні 600мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml122",
+    "slug": "manhal-pich-pidstavka-oleni-ml122",
+    "title": "Мангал-піч (\"ПІДСТАВКА - ОЛЕНІ\")",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 11900,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML122",
+    "short": "Мангал-піч (\"ПІДСТАВКА - ОЛЕНІ\"). Загальна довжина з поличкою 1350 мм,, Товщина каркасу: 3 мм, Товщина мангалу-жаровні з ребрами жорсткості: 4 мм.",
+    "images": [
+      "/images/products/ml122-1.jpg",
+      "/images/products/ml122-2.jpg",
+      "/images/products/ml122-3.jpg",
+      "/images/products/ml122-4.jpg",
+      "/images/products/ml122-5.jpg"
+    ],
+    "description": "Мангал-піч (\"ПІДСТАВКА - ОЛЕНІ\"). Загальна довжина з поличкою 1350 мм,. Товщина каркасу: 3 мм. Товщина мангалу-жаровні з ребрами жорсткості: 4 мм. Ширина жаровні: 370 мм, довжина жаровні 600мм. Висота каркаса: 735мм. В комплекті: бокова полиця + 1 м димар (з'ємний).",
+    "specs": [
+      {
+        "name": "Товщина каркасу",
+        "value": "3 мм"
+      },
+      {
+        "name": "Товщина мангалу-жаровні з ребрами жорсткості",
+        "value": "4 мм"
+      },
+      {
+        "name": "Ширина жаровні",
+        "value": "370 мм, довжина жаровні 600мм"
+      },
+      {
+        "name": "Висота каркаса",
+        "value": "735мм"
+      },
+      {
+        "name": "В комплекті",
+        "value": "бокова полиця + 1 м димар (з'ємний)"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml123",
+    "slug": "manhal-pich-z-kryshkoyu-pidstavka-oleni-ml123",
+    "title": "Мангал-піч з кришкою (\"ПІДСТАВКА - ОЛЕНІ\")",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 13650,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML123",
+    "short": "Мангал-піч з кришкою (\"ПІДСТАВКА - ОЛЕНІ\"). Загальна довжина з поличкою 1350 мм,, Товщина каркасу: 3 мм, Товщина мангалу-жаровні з ребрами жорсткості: 4 мм.",
+    "images": [
+      "/images/products/ml123-1.jpg",
+      "/images/products/ml123-2.jpg",
+      "/images/products/ml123-3.jpg",
+      "/images/products/ml123-4.jpg",
+      "/images/products/ml123-5.jpg"
+    ],
+    "description": "Мангал-піч з кришкою (\"ПІДСТАВКА - ОЛЕНІ\"). Загальна довжина з поличкою 1350 мм,. Товщина каркасу: 3 мм. Товщина мангалу-жаровні з ребрами жорсткості: 4 мм. Ширина жаровні: 370 мм, довжина жаровні 600мм. Висота каркаса: 735мм. В комплекті: бокова полиця + 1 м димар (з'ємний) + решітка гриль + термометр.",
+    "specs": [
+      {
+        "name": "Товщина каркасу",
+        "value": "3 мм"
+      },
+      {
+        "name": "Товщина мангалу-жаровні з ребрами жорсткості",
+        "value": "4 мм"
+      },
+      {
+        "name": "Ширина жаровні",
+        "value": "370 мм, довжина жаровні 600мм"
+      },
+      {
+        "name": "Висота каркаса",
+        "value": "735мм"
+      },
+      {
+        "name": "В комплекті",
+        "value": "бокова полиця + 1 м димар (з'ємний) + решітка гриль + термометр"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml124",
+    "slug": "manhal-nizhka-ml124",
+    "title": "Мангал \"НІЖКА\"",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 6500,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML124",
+    "short": "Мангал \"НІЖКА\". Мангал зварний на ніжці на: 8 шампурів, що обертається на 180 градусів. Товщина металу 3мм + з'ємна решітка гриль. Регулювання прожарювання по висоті.",
+    "images": [
+      "/images/products/ml124-1.jpg",
+      "/images/products/ml124-2.jpg",
+      "/images/products/ml124-3.jpg",
+      "/images/products/ml124-4.jpg",
+      "/images/products/ml124-5.jpg"
+    ],
+    "description": "Мангал \"НІЖКА\". Мангал зварний на ніжці на: 8 шампурів, що обертається на 180 градусів. Товщина металу 3мм + з'ємна решітка гриль. Регулювання прожарювання по висоті.",
+    "specs": [
+      {
+        "name": "Мангал зварний на ніжці на",
+        "value": "8 шампурів, що обертається на 180 градусів. Товщина металу 3мм + з'ємна решітка гриль. Регулювання прожарювання по висоті"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml125",
+    "slug": "manhal-vertykalnyy-ml125",
+    "title": "Мангал-вертикальний",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 3380,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML125",
+    "short": "Мангал-вертикальний. Товщина металу: 3мм.",
+    "images": [
+      "/images/products/ml125-1.jpg",
+      "/images/products/ml125-2.jpg",
+      "/images/products/ml125-3.jpg",
+      "/images/products/ml125-4.jpg",
+      "/images/products/ml125-5.jpg"
+    ],
+    "description": "Мангал-вертикальний. Товщина металу: 3мм.",
+    "specs": [
+      {
+        "name": "Товщина металу",
+        "value": "3мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml126",
+    "slug": "starter-dlya-rozpalyuvannya-vuhillya-malyy-ml126",
+    "title": "Стартер для розпалювання вугілля МАЛИЙ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 520,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML126",
+    "short": "Стартер для розпалювання вугілля МАЛИЙ. Діаметр 12см; Висота 22см; Глибина 15.5см, Товщина: 1мм;.",
+    "images": [
+      "/images/products/ml126-1.jpg",
+      "/images/products/ml126-2.jpg",
+      "/images/products/ml126-3.jpg",
+      "/images/products/ml126-4.jpg",
+      "/images/products/ml126-5.jpg"
+    ],
+    "description": "Стартер для розпалювання вугілля МАЛИЙ. Діаметр 12см; Висота 22см; Глибина 15.5см, Товщина: 1мм;.",
+    "specs": [
+      {
+        "name": "Діаметр 12см; Висота 22см; Глибина 15.5см, Товщина",
+        "value": "1мм;"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml127",
+    "slug": "starter-dlya-rozpalyuvannya-vuhillya-velykyy-ml127",
+    "title": "Стартер для розпалювання вугілля ВЕЛИКИЙ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 720,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML127",
+    "short": "Стартер для розпалювання вугілля ВЕЛИКИЙ. Діаметр 16.5 см; Висота 27см; Глибина 21см; Товщина: 1мм.",
+    "images": [
+      "/images/products/ml127-1.jpg",
+      "/images/products/ml127-2.jpg",
+      "/images/products/ml127-3.jpg",
+      "/images/products/ml127-4.jpg",
+      "/images/products/ml127-5.jpg"
+    ],
+    "description": "Стартер для розпалювання вугілля ВЕЛИКИЙ. Діаметр 16.5 см; Висота 27см; Глибина 21см; Товщина: 1мм.",
+    "specs": [
+      {
+        "name": "Діаметр 16.5 см; Висота 27см; Глибина 21см; Товщина",
+        "value": "1мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml128",
+    "slug": "starter-dlya-rozpalyuvannya-vuhillya-z-nerzhaviyuchoyi-stali-velykyy-ml128",
+    "title": "Стартер для розпалювання вугілля з НЕРЖАВІЮЧОЇ СТАЛІ - ВЕЛИКИЙ",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 1100,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML128",
+    "short": "Стартер для розпалювання вугілля з НЕРЖАВІЮЧОЇ СТАЛІ - ВЕЛИКИЙ. Діаметр 16.5 см; Висота 27см; Глибина 21см; Товщина: 1мм.",
+    "images": [
+      "/images/products/ml128-1.jpg",
+      "/images/products/ml128-2.jpg",
+      "/images/products/ml128-3.jpg",
+      "/images/products/ml128-4.jpg",
+      "/images/products/ml128-5.jpg"
+    ],
+    "description": "Стартер для розпалювання вугілля з НЕРЖАВІЮЧОЇ СТАЛІ - ВЕЛИКИЙ. Діаметр 16.5 см; Висота 27см; Глибина 21см; Товщина: 1мм.",
+    "specs": [
+      {
+        "name": "Діаметр 16.5 см; Висота 27см; Глибина 21см; Товщина",
+        "value": "1мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml130",
+    "slug": "pidstavka-z-kiltsyamy-pid-kazan-na-manhal-ml130",
+    "title": "Підставка з кільцями під казан на мангал",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 700,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML130",
+    "short": "Підставка з кільцями під казан на мангал. (можна замовити по індивідуальних розмірах), розміри: 35 на 30 товщина 3мм, діаметр отвору: 24см.",
+    "images": [
+      "/images/products/ml130-1.jpg",
+      "/images/products/ml130-2.jpg"
+    ],
+    "description": "Підставка з кільцями під казан на мангал. (можна замовити по індивідуальних розмірах). розміри: 35 на 30 товщина 3мм. діаметр отвору: 24см.",
+    "specs": [
+      {
+        "name": "розміри",
+        "value": "35 на 30 товщина 3мм"
+      },
+      {
+        "name": "діаметр отвору",
+        "value": "24см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml131",
+    "slug": "pidstavka-pid-kazan-na-manhal-ml131",
+    "title": "Підставка під казан на мангал",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 550,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML131",
+    "short": "Підставка під казан на мангал. (можна замовити по індивідуальних розмірах), розміри: 31 на 31 товщина 3мм, діаметр отвору: 24см.",
+    "images": [
+      "/images/products/ml131-1.jpg",
+      "/images/products/ml131-2.jpg",
+      "/images/products/ml131-3.jpg",
+      "/images/products/ml131-4.jpg"
+    ],
+    "description": "Підставка під казан на мангал. (можна замовити по індивідуальних розмірах). розміри: 31 на 31 товщина 3мм. діаметр отвору: 24см.",
+    "specs": [
+      {
+        "name": "розміри",
+        "value": "31 на 31 товщина 3мм"
+      },
+      {
+        "name": "діаметр отвору",
+        "value": "24см"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml136",
+    "slug": "pidstavka-dlya-aksesuariv-do-manhalu-ml136",
+    "title": "Підставка для аксесуарів до мангалу",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 550,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML136",
+    "short": "Підставка для аксесуарів до мангалу. (можна замовити по індивідуальних розмірах), розміри: 31 на 31 товщина 3мм.",
+    "images": [
+      "/images/products/ml136-1.jpg",
+      "/images/products/ml136-2.jpg",
+      "/images/products/ml136-3.jpg",
+      "/images/products/ml136-4.jpg",
+      "/images/products/ml136-5.jpg"
+    ],
+    "description": "Підставка для аксесуарів до мангалу. (можна замовити по індивідуальних розмірах). розміри: 31 на 31 товщина 3мм.",
+    "specs": [
+      {
+        "name": "розміри",
+        "value": "31 на 31 товщина 3мм"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml138",
+    "slug": "chokhol-dlya-manhala-valizy-ta-rozbirnoho-nyzkoho-na-6-shampuriv-ml138",
+    "title": "Чохол для мангала валізи та розбірного низького на 6 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 400,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML138",
+    "short": "Чохол для мангала валізи та розбірного низького на 6 шампурів. 44*32*7.",
+    "images": [
+      "/images/products/ml138-1.jpg",
+      "/images/products/ml138-2.jpg",
+      "/images/products/ml138-3.jpg",
+      "/images/products/ml138-4.jpg",
+      "/images/products/ml138-5.jpg"
+    ],
+    "description": "Чохол для мангала валізи та розбірного низького на 6 шампурів. 44*32*7.",
+    "specs": [],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml139",
+    "slug": "chokhol-dlya-manhala-valizy-ta-rozbirnoho-nyzkoho-na-8shampuriv-ml139",
+    "title": "Чохол для мангала валізи та розбірного низького на 8шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 450,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML139",
+    "short": "Чохол для мангала валізи та розбірного низького на 8шампурів. 58*32*7.",
+    "images": [
+      "/images/products/ml139-1.jpg",
+      "/images/products/ml139-2.jpg",
+      "/images/products/ml139-3.jpg",
+      "/images/products/ml139-4.jpg",
+      "/images/products/ml139-5.jpg"
+    ],
+    "description": "Чохол для мангала валізи та розбірного низького на 8шампурів. 58*32*7.",
+    "specs": [],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml140",
+    "slug": "chokhol-dlya-manhala-valizy-ta-rozbirnoho-nyzkoho-na-10-shampuriv-ml140",
+    "title": "Чохол для мангала валізи та розбірного низького на 10 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 500,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML140",
+    "short": "Чохол для мангала валізи та розбірного низького на 10 шампурів. 68*32*7.",
+    "images": [
+      "/images/products/ml140-1.jpg",
+      "/images/products/ml140-2.jpg",
+      "/images/products/ml140-3.jpg",
+      "/images/products/ml140-4.jpg",
+      "/images/products/ml140-5.jpg"
+    ],
+    "description": "Чохол для мангала валізи та розбірного низького на 10 шампурів. 68*32*7.",
+    "specs": [],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml141",
+    "slug": "chokhol-dlya-manhala-na-12-shampuriv-danyy-chokhol-pidkhodyt-na-vsi-manhaly-rozbirni-vysoki-na-manhaly-vysoki-z-nyzhnoyu-polkoyu-ml141",
+    "title": "Чохол для мангала на 12 шампурів (даний чохол підходить на всі мангали розбірні високі + на мангали високі з нижньою полкою)",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 550,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML141",
+    "short": "Чохол для мангала на 12 шампурів (даний чохол підходить на всі мангали розбірні високі + на мангали високі з нижньою полкою). 78*32*7.",
+    "images": [
+      "/images/products/ml141-1.jpg",
+      "/images/products/ml141-2.jpg",
+      "/images/products/ml141-3.jpg",
+      "/images/products/ml141-4.jpg",
+      "/images/products/ml141-5.jpg"
+    ],
+    "description": "Чохол для мангала на 12 шампурів (даний чохол підходить на всі мангали розбірні високі + на мангали високі з нижньою полкою). 78*32*7.",
+    "specs": [],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml142",
+    "slug": "chokhol-na-manhal-avtomatychnyy-rozbirnyy-nyzkyy-pid-6-shampuriv-ml142",
+    "title": "Чохол на мангал автоматичний розбірний низький під 6 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 450,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML142",
+    "short": "Чохол на мангал автоматичний розбірний низький під 6 шампурів. присутній карманчик для моторчика, 44*36*7.",
+    "images": [
+      "/images/products/ml142-1.jpg",
+      "/images/products/ml142-2.jpg",
+      "/images/products/ml142-3.jpg",
+      "/images/products/ml142-4.jpg",
+      "/images/products/ml142-5.jpg"
+    ],
+    "description": "Чохол на мангал автоматичний розбірний низький під 6 шампурів. присутній карманчик для моторчика. 44*36*7.",
+    "specs": [],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml143",
+    "slug": "chokhol-na-manhal-avtomatychnyy-rozbirnyy-nyzkyy-pid-8-shampuriv-pid-turbo-pich-ml143",
+    "title": "Чохол на мангал автоматичний розбірний низький під 8 шампурів - під Турбо-піч",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 500,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML143",
+    "short": "Чохол на мангал автоматичний розбірний низький під 8 шампурів - під Турбо-піч. присутній карманчик для моторчика, 63*36*7.",
+    "images": [
+      "/images/products/ml143-1.jpg",
+      "/images/products/ml143-2.jpg",
+      "/images/products/ml143-3.jpg",
+      "/images/products/ml143-4.jpg",
+      "/images/products/ml143-5.jpg"
+    ],
+    "description": "Чохол на мангал автоматичний розбірний низький під 8 шампурів - під Турбо-піч. присутній карманчик для моторчика. 63*36*7.",
+    "specs": [],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml144",
+    "slug": "chokhol-na-manhal-avtomatychnyy-rozbirnyy-nyzkyy-pid-10-shampuriv-ml144",
+    "title": "Чохол на мангал автоматичний розбірний низький під 10 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 550,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML144",
+    "short": "Чохол на мангал автоматичний розбірний низький під 10 шампурів. присутній карманчик для моторчика, 73*36*7.",
+    "images": [
+      "/images/products/ml144-1.jpg",
+      "/images/products/ml144-2.jpg",
+      "/images/products/ml144-3.jpg",
+      "/images/products/ml144-4.jpg",
+      "/images/products/ml144-5.jpg"
+    ],
+    "description": "Чохол на мангал автоматичний розбірний низький під 10 шампурів. присутній карманчик для моторчика. 73*36*7.",
+    "specs": [],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml145",
+    "slug": "chokhol-na-manhal-avtomatychnyy-rozbirnyy-nyzkyy-pid-12-shampuriv-pidkhodyt-na-manhal-rozbirnyy-vysokyy-avtomatychnyy-pid-8-ta-10-shampuriv-ml145",
+    "title": "Чохол на мангал автоматичний розбірний низький під 12 шампурів (підходить на мангал розбірний високий автоматичний під 8 та 10 шампурів)",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 600,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML145",
+    "short": "Чохол на мангал автоматичний розбірний низький під 12 шампурів (підходить на мангал розбірний високий автоматичний під 8 та 10 шампурів). присутній карманчик для моторчика, 85*36*7.",
+    "images": [
+      "/images/products/ml145-1.jpg",
+      "/images/products/ml145-2.jpg",
+      "/images/products/ml145-3.jpg",
+      "/images/products/ml145-4.jpg",
+      "/images/products/ml145-5.jpg"
+    ],
+    "description": "Чохол на мангал автоматичний розбірний низький під 12 шампурів (підходить на мангал розбірний високий автоматичний під 8 та 10 шампурів). присутній карманчик для моторчика. 85*36*7.",
+    "specs": [],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "ml146",
+    "slug": "chokhol-velykyy-na-manhal-litak-ml146",
+    "title": "Чохол Великий на мангал Літак",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 700,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "ML146",
+    "short": "Чохол Великий на мангал Літак. тканина оксфорд чорнього кольору, розмір: 90*40*7.",
+    "images": [
+      "/images/products/ml146-1.jpg",
+      "/images/products/ml146-2.jpg",
+      "/images/products/ml146-3.jpg",
+      "/images/products/ml146-4.jpg",
+      "/images/products/ml146-5.jpg"
+    ],
+    "description": "Чохол Великий на мангал Літак. тканина оксфорд чорнього кольору. розмір: 90*40*7.",
+    "specs": [
+      {
+        "name": "розмір",
+        "value": "90*40*7"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "kpb040",
+    "slug": "burzhuyka-dekoratyvna-kpb040",
+    "title": "Буржуйка \"Декоративна\"",
+    "category": "burzhujky",
+    "subcategory": null,
+    "price": 8000,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "KPB040",
+    "short": "Буржуйка \"Декоративна\"",
+    "images": [
+      "/images/products/kpb040-1.jpg",
+      "/images/products/kpb040-2.jpg",
+      "/images/products/kpb040-3.jpg",
+      "/images/products/kpb040-4.jpg",
+      "/images/products/kpb040-5.jpg"
+    ],
+    "description": "Буржуйка \"Декоративна\"",
+    "specs": [],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
+  },
+  {
+    "id": "kpb043",
+    "slug": "burzhuyka-bob-3mm-kpb043",
+    "title": "Буржуйка \"БОБ\", 3мм",
+    "category": "burzhujky",
+    "subcategory": null,
+    "price": 6500,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "KPB043",
+    "short": "Буржуйка \"БОБ\", 3мм. Всередині проварений короб для циркуляції повітря., Товщина - 3мм, Висота – 40 см.",
+    "images": [
+      "/images/products/kpb043-1.jpg",
+      "/images/products/kpb043-2.jpg",
+      "/images/products/kpb043-3.jpg",
+      "/images/products/kpb043-4.jpg",
+      "/images/products/kpb043-5.jpg"
+    ],
+    "description": "Буржуйка \"БОБ\", 3мм. Всередині проварений короб для циркуляції повітря.. Товщина - 3мм. Висота – 40 см. Довжина – 47 см. Ширина – 31 см. Варильна поверхня – 15 см. Діаметр димоходу – 102 мм. Вага – 40 кг.",
+    "specs": [],
+    "reviewsMeta": {
+      "rating": 0,
+      "count": 0
+    }
   }
 ]

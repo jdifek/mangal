@@ -1,0 +1,306 @@
+[
+  {
+    "id": "mangal-5mm-13sh",
+    "slug": "mangal-barbekyu-5-mm-posileniy-z-pidstavkoyu-pid-kazan",
+    "title": "Мангал-барбекю 5 мм посилений з підставкою під казан на 13 шампурів",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 10750,
+    "oldPrice": 11900,
+    "recommended": 1,
+    "featured": true,
+    "model": "414С",
+    "short": "Посилений мангал 5 мм з підставкою під казан, кришкою та 13 шампурами.",
+    "images": [
+      "https://images.pexels.com/photos/38346591/pexels-photo-38346591.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/11989697/pexels-photo-11989697.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "description": "Посилений мангал-барбекю з листової сталі 5 мм — найбільш універсальна модель у лінійці BORO. Товсті стінки рівномірно віддають жар, не ведуться від температури та служать десятиліттями. Підставка дозволяє встановлювати казан до 12 л, а фігурна кришка з термометром перетворює мангал у справжню барбекю-піч: можна готувати не лише шашлик, а й плов, ребра та овочі на решітці.",
+    "specs": [
+      {
+        "name": "Товщина сталі",
+        "value": "5 мм"
+      },
+      {
+        "name": "Кількість шампурів",
+        "value": "13 шт"
+      },
+      {
+        "name": "Розміри (Д×Ш×В)",
+        "value": "80×35×90 см"
+      },
+      {
+        "name": "Вага",
+        "value": "48 кг"
+      },
+      {
+        "name": "Термометр",
+        "value": "Так"
+      },
+      {
+        "name": "Форма кришки",
+        "value": "Трапецевидна"
+      },
+      {
+        "name": "Підставка під казан",
+        "value": "Так, до 12 л"
+      },
+      {
+        "name": "Гарантія",
+        "value": "2 роки"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 4.9,
+      "count": 23
+    }
+  },
+  {
+    "id": "mangal-rozborniy-6sh",
+    "slug": "rozbirniy-mangal-3-mm-na-6-shampuriv",
+    "title": "Мангал розбірний 3 мм на 6 шампурів",
+    "category": "mangaly",
+    "subcategory": "rozbirni-mangaly",
+    "price": 3450,
+    "oldPrice": null,
+    "recommended": 2,
+    "featured": true,
+    "model": "101Р",
+    "short": "Компактний розбірний мангал для виїзду на природу. Збирається за 5 хвилин.",
+    "images": [
+      "https://images.pexels.com/photos/38843568/pexels-photo-38843568.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/8707683/pexels-photo-8707683.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "description": "Легкий та надійний розбірний мангал для виїздів на природу. Стінки з сталі 3 мм добре тримають жар та не ведуться після декількох використань. Конструкція збирається без інструментів за 5 хвилин: жодних болтів та гайок — усі елементи фіксуються в пази. У розібраному вигляді мангал поміщається у багажник легкової автівки.",
+    "specs": [
+      {
+        "name": "Товщина сталі",
+        "value": "3 мм"
+      },
+      {
+        "name": "Кількість шампурів",
+        "value": "6 шт"
+      },
+      {
+        "name": "Розміри в зборі (Д×Ш×В)",
+        "value": "60×30×55 см"
+      },
+      {
+        "name": "Вага",
+        "value": "18 кг"
+      },
+      {
+        "name": "Час збирання",
+        "value": "≈5 хвилин"
+      },
+      {
+        "name": "Гарантія",
+        "value": "1 рік"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 4.7,
+      "count": 14
+    }
+  },
+  {
+    "id": "mangal-stacionarniy-10sh",
+    "slug": "stacionarniy-mangal-4-mm-z-kozirkom-na-10-shampuriv",
+    "title": "Мангал стаціонарний 4 мм з козирком на 10 шампурів",
+    "category": "mangaly",
+    "subcategory": "stacionarni-mangaly",
+    "price": 8900,
+    "oldPrice": 9750,
+    "recommended": 3,
+    "featured": true,
+    "model": "210С",
+    "short": "Стаціонарний мангал з дахом, полицею та гаком для казана.",
+    "images": [
+      "https://images.pexels.com/photos/8250690/pexels-photo-8250690.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/12738462/pexels-photo-12738462.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "description": "Стаціонарний мангал для двору чи альтанки. Листова сталь 4 мм, суцільнозварні шви, козирок від дощу, нижня полиця для дров та посуду, гак під казан. Такий мангал стає центром відпочинку на ділянці: на ньому можна готувати шашлик, ребра, рибу та страви в казані.",
+    "specs": [
+      {
+        "name": "Товщина сталі",
+        "value": "4 мм"
+      },
+      {
+        "name": "Кількість шампурів",
+        "value": "10 шт"
+      },
+      {
+        "name": "Розміри (Д×Ш×В)",
+        "value": "100×40×150 см (з козирком)"
+      },
+      {
+        "name": "Вага",
+        "value": "65 кг"
+      },
+      {
+        "name": "Козирок",
+        "value": "Так"
+      },
+      {
+        "name": "Полиця для посуду",
+        "value": "Так"
+      },
+      {
+        "name": "Гарантія",
+        "value": "2 роки"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 4.8,
+      "count": 9
+    }
+  },
+  {
+    "id": "burzhuyka-garazhna",
+    "slug": "burzhuyka-garazhna-na-drovah-4-mm",
+    "title": "Буржуйка гаражна на дровах 4 мм",
+    "category": "burzhujky",
+    "subcategory": null,
+    "price": 5200,
+    "oldPrice": null,
+    "recommended": 4,
+    "featured": true,
+    "model": "310Г",
+    "short": "Компактна дров'яна піч для гаража та майстерні. Прогріває до 20 м².",
+    "images": [
+      "https://images.pexels.com/photos/14545484/pexels-photo-14545484.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/6747098/pexels-photo-6747098.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "description": "Компактна буржуйка для гаража, майстерні або теплиці. Корпус з сталі 4 мм не прогоряє та довго віддає тепло після затухання. Верхня частина виконує роль варильної поверхні — можна закип'ятити чайник або розігріти їжу. Димохідний патрубок 120 мм під стандартну трубу.",
+    "specs": [
+      {
+        "name": "Товщина сталі",
+        "value": "4 мм"
+      },
+      {
+        "name": "Об'єм приміщення",
+        "value": "до 20 м²"
+      },
+      {
+        "name": "Розміри (Ш×Г×В)",
+        "value": "45×35×60 см"
+      },
+      {
+        "name": "Вага",
+        "value": "32 кг"
+      },
+      {
+        "name": "Димохід",
+        "value": "патрубок 120 мм"
+      },
+      {
+        "name": "Варильна поверхня",
+        "value": "Так"
+      },
+      {
+        "name": "Гарантія",
+        "value": "1 рік"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 4.6,
+      "count": 11
+    }
+  },
+  {
+    "id": "burzhuyka-varilochna",
+    "slug": "burzhuyka-z-varilnoyu-poverkhneyu-dlya-dachi",
+    "title": "Буржуйка з варильною поверхнею для дачі",
+    "category": "burzhujky",
+    "subcategory": "burzhujky-z-varilnoyu-poverkhneyu",
+    "price": 7400,
+    "oldPrice": 8200,
+    "recommended": 5,
+    "featured": false,
+    "model": "320Д",
+    "short": "Дачна піч з двома конфорками та відсіком для дров.",
+    "images": [
+      "https://images.pexels.com/photos/11254187/pexels-photo-11254187.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/32653732/pexels-photo-32653732.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "description": "Дачна буржуйка з варильною поверхнею на дві конфорки. Піч опалює приміщення до 25 м² та дозволяє одночасно готувати їжу. У нижній частині — відсік для дров. Сталь 4–5 мм, знімні конфорки, регулятор подачі повітря для тривалого горіння.",
+    "specs": [
+      {
+        "name": "Товщина сталі",
+        "value": "4–5 мм"
+      },
+      {
+        "name": "Об'єм приміщення",
+        "value": "до 25 м²"
+      },
+      {
+        "name": "Конфорки",
+        "value": "2 шт, знімні"
+      },
+      {
+        "name": "Розміри (Ш×Г×В)",
+        "value": "60×40×75 см"
+      },
+      {
+        "name": "Вага",
+        "value": "48 кг"
+      },
+      {
+        "name": "Гарантія",
+        "value": "2 роки"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 4.8,
+      "count": 6
+    }
+  },
+  {
+    "id": "kazan-chugun-12l",
+    "slug": "kazan-chugunnij-12-litrov-z-kryshkoyu",
+    "title": "Казан чавунний 12 літрів з кришкою",
+    "category": "mangaly",
+    "subcategory": null,
+    "price": 2400,
+    "oldPrice": null,
+    "recommended": null,
+    "featured": false,
+    "model": "501К",
+    "short": "Литий чавунний казан 12 л з кришкою — для плову та страв на вогні.",
+    "images": [
+      "https://images.pexels.com/photos/8250334/pexels-photo-8250334.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "https://images.pexels.com/photos/3619859/pexels-photo-3619859.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    ],
+    "description": "Класичний литий чавунний казан на 12 літрів з щільною кришкою. Товсті стінки рівномірно прогріваються та довго тримають тепло — плов, узвар та страви на кістках виходять насиченими. Підходить для наших мангалів з підставкою під казан та для стаціонарних конструкцій.",
+    "specs": [
+      {
+        "name": "Матеріал",
+        "value": "чавун, лиття"
+      },
+      {
+        "name": "Об'єм",
+        "value": "12 л"
+      },
+      {
+        "name": "Діаметр",
+        "value": "36 см"
+      },
+      {
+        "name": "Вага",
+        "value": "9,5 кг"
+      },
+      {
+        "name": "Кришка",
+        "value": "чавун, в комплекті"
+      },
+      {
+        "name": "Гарантія",
+        "value": "1 рік"
+      }
+    ],
+    "reviewsMeta": {
+      "rating": 4.9,
+      "count": 8
+    }
+  }
+]
